@@ -1,0 +1,1345 @@
+<!--
+
+App Library
+
+A curated library of free online tools and web apps: converters, calculators, image,
+audio, video, AI and productivity utilities - all in one place, all free to use.
+
+The app list is loaded from apps.json
+(https://nonconfirmed.com/app-library/apps.json) and can be updated
+without touching this file.
+
+App Library is FREE TO USE.
+
+Copying and distribution of this tool is strictly prohibited. Someone eventually spent time to make this. So if you like, share it or put a link to it.
+
+This tool is provided as it is! The creator, his representatives, site owners where this tool resides as well as any subsidiaries and collaborators or any other party will NOT be held responsible for any damage caused by use or misuse of this tool and potential data loss.
+
+App Library is created by Stojan Nikolovski (aka ColeN, aka ColeNikol or simply just "C") for the NonConfirmed.com
+
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App Library - Free Online Tools</title>
+    <meta name="description" content="App Library is a curated collection of free online tools and web apps: converters, calculators, image, audio and video tools, AI utilities and more. Search by name or filter by tags to find the right tool fast.">
+    <meta name="keywords" content="app library, apps library, free online tools, web tools, free web apps, online converters, calculators, AI tools, productivity tools, image tools, audio tools, video tools, utilities, nonconfirmed">
+
+    <!-- Open Graph Meta Tags for Social Sharing -->
+    <meta property="og:title" content="App Library - Free Online Tools">
+    <meta property="og:description" content="A curated library of free online tools and web apps: converters, calculators, image, audio and video tools, AI utilities and more - all free to use.">
+    <meta property="og:image" content="https://nonconfirmed.com/app-library/og-image.jpg">
+    <meta property="og:image:secure_url" content="https://nonconfirmed.com/app-library/og-image.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Apps Library - a bookshelf full of colorful app icons above an open book">
+    <meta property="og:url" content="https://nonconfirmed.com/app-library/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="App Library">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="App Library - Free Online Tools">
+    <meta name="twitter:description" content="A curated library of free online tools and web apps: converters, calculators, image, audio and video tools, AI utilities and more.">
+    <meta name="twitter:image" content="https://nonconfirmed.com/app-library/og-image.jpg">
+    <meta name="twitter:image:alt" content="Apps Library - a bookshelf full of colorful app icons above an open book">
+
+    <link rel="canonical" href="https://nonconfirmed.com/app-library/">
+
+    <!-- Icons: favicon.png (the Icon-512 artwork) is the app logo/icon,
+         favicon.ico the classic browser favicon. All icon files live at
+         https://nonconfirmed.com/app-library/ -->
+    <link rel="icon" href="https://nonconfirmed.com/app-library/favicon.ico" sizes="48x48">
+    <link rel="icon" type="image/png" sizes="512x512" href="https://nonconfirmed.com/app-library/favicon.png">
+    <link rel="apple-touch-icon" href="https://nonconfirmed.com/app-library/apple-touch-icon.png">
+    <meta name="theme-color" content="#1e293b">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-JD7B9Z5SL7"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-JD7B9Z5SL7');
+    </script>
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        dark: {
+                            100: '#1e293b',
+                            200: '#172033',
+                            300: '#0f172a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background: linear-gradient(145deg, #f8fafc 0%, #f1f5f9 100%);
+            min-height: 100vh;
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+        }
+        .dark body {
+            background: linear-gradient(145deg, #1a202c 0%, #111827 100%);
+        }
+        .app-card {
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .app-card:hover {
+            transform: translateY(-2px);
+        }
+
+        /* Tag hover effects */
+        .tag {
+            transition: all 0.2s ease;
+        }
+        .tag:hover {
+            background-color: #3b82f6 !important;
+            color: white !important;
+            transform: translateY(-1px);
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        .dark .tag:hover {
+            background-color: #3b82f6 !important;
+            color: white !important;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Theme toggle - matching the other NonConfirmed apps */
+        .theme-toggle {
+            background: white;
+            border: 1px solid #e2e8f0;
+            border-radius: 30px;
+            padding: 0.25rem;
+            display: flex;
+            gap: 0.25rem;
+        }
+        .dark .theme-toggle {
+            background: #1f2937;
+            border-color: #4b5563;
+        }
+        .theme-option {
+            padding: 0.4rem 0.8rem;
+            border-radius: 30px;
+            font-size: 0.75rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .theme-option.active {
+            background: #3b82f6;
+            color: white;
+        }
+
+        /* Header icon buttons */
+        .header-icon-btn {
+            background: white;
+            border: 1px solid #e2e8f0;
+            color: #4b5563;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.2s;
+        }
+        .dark .header-icon-btn {
+            background: #1f2937;
+            border-color: #4b5563;
+            color: #9ca3af;
+        }
+        .header-icon-btn:hover {
+            background: #f3f4f6;
+            color: #3b82f6;
+        }
+        .dark .header-icon-btn:hover {
+            background: #374151;
+            color: #60a5fa;
+        }
+
+        /* Modal Styles - matching the other NonConfirmed apps */
+        .modal-overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0,0,0,0.5);
+            backdrop-filter: blur(4px);
+            z-index: 1000;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal-card {
+            background: white;
+            border-radius: 32px;
+            padding: 32px;
+            max-width: 800px;
+            width: 90%;
+            max-height: 85vh;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .dark .modal-card {
+            background: #1f2937;
+            color: #e5e7eb;
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 16px;
+            right: 16px;
+            font-size: 24px;
+            cursor: pointer;
+            color: #999;
+            z-index: 10;
+            width: 30px;
+            height: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal-close:hover {
+            color: #3b82f6;
+        }
+
+        .dark .modal-close:hover {
+            color: #60a5fa;
+        }
+
+        /* Modal Content Scroll */
+        .modal-content-scroll {
+            overflow-y: auto;
+            padding-right: 0.5rem;
+            margin-top: 0.5rem;
+            flex: 1;
+            scrollbar-width: thin;
+            scrollbar-color: #3b82f6 #e2e8f0;
+        }
+
+        .dark .modal-content-scroll {
+            scrollbar-color: #4b5563 #1f2937;
+        }
+
+        .modal-content-scroll::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        .modal-content-scroll::-webkit-scrollbar-track {
+            background: #e2e8f0;
+            border-radius: 10px;
+        }
+
+        .modal-content-scroll::-webkit-scrollbar-thumb {
+            background: #3b82f6;
+            border-radius: 10px;
+        }
+
+        .dark .modal-content-scroll::-webkit-scrollbar-track {
+            background: #1f2937;
+        }
+
+        .dark .modal-content-scroll::-webkit-scrollbar-thumb {
+            background: #4b5563;
+        }
+
+        /* Ad Grid */
+        .ad-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+            margin-top: 16px;
+        }
+
+        @media (min-width: 640px) {
+            .ad-grid {
+                grid-template-columns: repeat(4, 1fr);
+                gap: 12px;
+            }
+        }
+
+        .ad-item {
+            text-align: center;
+            transition: transform 0.2s ease;
+        }
+
+        .ad-item:hover {
+            transform: scale(1.05);
+        }
+
+        .ad-item img {
+            width: 100%;
+            aspect-ratio: 1;
+            object-fit: cover;
+            border-radius: 12px;
+            border: 2px solid #e2e8f0;
+            transition: all 0.2s;
+        }
+
+        .dark .ad-item img {
+            border-color: #4b5563;
+        }
+
+        /* Help section styles */
+        .help-section {
+            margin-bottom: 24px;
+        }
+
+        .help-section h3 {
+            font-weight: 600;
+            margin-bottom: 8px;
+            font-size: 18px;
+        }
+
+        .help-section p {
+            color: #666;
+            margin-bottom: 8px;
+            line-height: 1.6;
+        }
+
+        .dark .help-section p {
+            color: #9ca3af;
+        }
+
+        .help-section ul {
+            list-style-type: disc;
+            padding-left: 20px;
+            color: #666;
+        }
+
+        .dark .help-section ul {
+            color: #9ca3af;
+        }
+
+        /* Toast */
+        .toast {
+            position: fixed;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #333;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 30px;
+            z-index: 2000;
+            opacity: 0;
+            transition: opacity 0.3s;
+            font-size: 14px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            pointer-events: none;
+        }
+
+        .toast.show {
+            opacity: 1;
+        }
+
+        /* Loading */
+        .loading {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(255,255,255,0.8);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            z-index: 3000;
+        }
+
+        .dark .loading {
+            background: rgba(0,0,0,0.8);
+        }
+
+        .loading-spinner {
+            width: 50px;
+            height: 50px;
+            border: 4px solid #e2e8f0;
+            border-top-color: #3b82f6;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        /* Tooltip */
+        .tooltip {
+            position: relative;
+            display: inline-block;
+        }
+        .tooltip .tooltiptext {
+            visibility: hidden;
+            width: 80px;
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            border-radius: 6px;
+            padding: 4px 0;
+            position: absolute;
+            z-index: 1000;
+            bottom: 125%;
+            left: 50%;
+            margin-left: -40px;
+            opacity: 0;
+            transition: opacity 0.3s;
+            font-size: 11px;
+            pointer-events: none;
+        }
+        .tooltip:hover .tooltiptext {
+            visibility: visible;
+            opacity: 1;
+        }
+
+        /* Close button in modal */
+        .close-modal-btn {
+            background: #f3f4f6;
+            border: none;
+            padding: 8px 24px;
+            border-radius: 30px;
+            font-size: 14px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .close-modal-btn:hover {
+            background: #e5e7eb;
+        }
+        .dark .close-modal-btn {
+            background: #374151;
+            color: #e5e7eb;
+        }
+        .dark .close-modal-btn:hover {
+            background: #4b5563;
+        }
+
+        /* Category view: show/hide controls and collapsible category sections */
+        #categoryControls { display: none; }
+        #categoryControls.visible { display: flex; }
+        .category-grid {
+            display: grid;
+            grid-template-columns: repeat(1, 1fr);
+            gap: 1rem;
+            margin-top: 0.5rem;
+        }
+        .category-grid.hidden { display: none !important; }
+        @media (min-width: 640px) { .category-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media (min-width: 768px) { .category-grid { grid-template-columns: repeat(3, 1fr); } }
+        @media (min-width: 1024px) { .category-grid { grid-template-columns: repeat(4, 1fr); } }
+        .category-header .chevron { transition: transform 0.2s ease; }
+        .category-header[aria-expanded="false"] .chevron { transform: rotate(-90deg); }
+
+        /* Header logo */
+        .header-logo {
+            width: 48px;
+            height: 48px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        @media (min-width: 640px) {
+            .header-logo {
+                width: 56px;
+                height: 56px;
+            }
+        }
+
+        /* Social sharing buttons */
+        .social-btn {
+            transition: transform 0.2s ease;
+        }
+        .social-btn:hover {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body class="antialiased text-gray-800 dark:text-gray-200 transition-colors duration-300">
+    <!-- Loading -->
+    <div class="loading" id="loading">
+        <div class="loading-spinner"></div>
+    </div>
+
+    <!-- Toast -->
+    <div class="toast" id="toast"></div>
+
+    <!-- Help Modal -->
+    <div class="modal-overlay" id="helpModal" role="dialog" aria-modal="true" aria-labelledby="helpModalTitle">
+        <div class="modal-card relative">
+            <span class="modal-close" id="closeHelpModal">&times;</span>
+            <h2 id="helpModalTitle" class="text-2xl font-semibold mb-6 flex items-center gap-2">
+                <i class="fa-regular fa-circle-question"></i> How to Use App Library
+            </h2>
+
+            <div class="modal-content-scroll pr-2">
+                <div class="help-section">
+                    <h3>Browsing Apps</h3>
+                    <p>App Library is a curated collection of free online tools and web apps. Every card shows the app icon, name, website and a short description:</p>
+                    <ul>
+                        <li>Click on any app card to open the tool in a new tab</li>
+                        <li>Use the search bar to filter apps by name or description</li>
+                        <li>Order the list with the <strong>Sort</strong> menu: by name (A → Z / Z → A) or grouped by category (A → Z)</li>
+                        <li>Click on a tag chip to show only apps with that tag</li>
+                        <li>Click <strong>All</strong> above the grid to clear the tag filter</li>
+                        <li>The app list is maintained in <strong>apps.json</strong>, so new tools appear automatically</li>
+                    </ul>
+                </div>
+
+                <div class="help-section">
+                    <h3>Sorting &amp; Categories</h3>
+                    <p>The <strong>Sort</strong> menu above the grid controls how the apps are ordered:</p>
+                    <ul>
+                        <li><strong>Name (A → Z)</strong> / <strong>Name (Z → A)</strong> - all apps in one list, ordered alphabetically by app name</li>
+                        <li><strong>Category (A → Z)</strong> - apps grouped under alphabetically sorted category headings; each app is listed under its first category</li>
+                    </ul>
+                    <p>In the category view you decide which categories are visible: click a category header to show or hide that group, or use the <strong>Show all</strong> / <strong>Hide all</strong> buttons. Your sort and category choices are remembered for your next visit.</p>
+                </div>
+
+                <div class="help-section">
+                    <h3>Change Theme</h3>
+                    <p>Use the theme toggle in the header to switch between light and dark mode. Your preference is saved for next time.</p>
+                </div>
+
+                <!-- Social Sharing Section -->
+                <div class="help-section">
+                    <h3>Share App Library</h3>
+                    <p>Like this app? Share it with your friends!</p>
+                    <div class="flex space-x-3 justify-center mt-3">
+                        <a href="#" class="social-btn share-btn" data-platform="twitter" style="background-color: #1DA1F2; width: 40px; height: 40px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; color: white;">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-btn share-btn" data-platform="facebook" style="background-color: #3b5998; width: 40px; height: 40px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; color: white;">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-btn share-btn" data-platform="linkedin" style="background-color: #0077b5; width: 40px; height: 40px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; color: white;">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="social-btn share-btn" data-platform="whatsapp" style="background-color: #25D366; width: 40px; height: 40px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; color: white;">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="#" class="social-btn share-btn" data-platform="reddit" style="background-color: #FF5700; width: 40px; height: 40px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; color: white;">
+                            <i class="fab fa-reddit-alien"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Ads in help modal - 4 ads grid -->
+                <div class="mt-6">
+                    <h3 class="font-semibold text-lg mb-3">More apps you'll like</h3>
+                    <div id="helpAds" class="ad-grid"></div>
+                </div>
+            </div>
+
+            <div class="mt-6 text-right">
+                <button id="closeHelpModalBtn" class="close-modal-btn">Got it!</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Ad Modal -->
+    <div class="modal-overlay" id="adModal" role="dialog" aria-modal="true" aria-labelledby="adModalTitle">
+        <div class="modal-card relative">
+            <div class="flex items-center justify-between mb-4">
+                <h2 id="adModalTitle" class="text-2xl font-semibold">Sponsored Content</h2>
+                <div class="flex items-center gap-4">
+                    <span id="adCountdown" class="text-lg text-gray-600 dark:text-gray-400">15</span>
+                    <span class="modal-close" id="closeAdModal">&times;</span>
+                </div>
+            </div>
+            <p class="text-gray-600 dark:text-gray-400 mb-5">Thank you for using our free tool! Here are some offers that you might like and will help keep this tool free:</p>
+            <div class="modal-content-scroll">
+                <div id="adModalContent" class="ad-grid"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="bg-white dark:bg-dark-100 shadow-lg py-4 px-6 flex justify-between items-center sticky top-0 z-40">
+        <div class="flex items-center gap-3">
+            <img src="favicon.png" alt="App Library logo" class="header-logo" width="56" height="56">
+            <h1 class="text-2xl font-bold text-blue-600 dark:text-blue-400">
+                App <span class="text-sm font-normal text-gray-500 dark:text-gray-400">Library</span>
+            </h1>
+        </div>
+
+        <div class="flex items-center gap-2">
+            <!-- Theme Toggle -->
+            <div class="theme-toggle">
+                <span id="themeLight" class="theme-option" data-theme="light">☀️ Light</span>
+                <span id="themeDark" class="theme-option active" data-theme="dark">🌙 Dark</span>
+            </div>
+
+            <!-- Help Button with tooltip -->
+            <div class="tooltip">
+                <button id="helpButton" class="header-icon-btn" aria-label="Help">
+                    <i class="fa-regular fa-circle-question"></i>
+                </button>
+                <span class="tooltiptext">Help</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="px-4 py-6 w-full max-w-screen-2xl mx-auto">
+        <!-- Controls Section -->
+        <div class="bg-white dark:bg-dark-100 rounded-2xl shadow-lg p-4 mb-6 border border-gray-200 dark:border-gray-700">
+            <div class="flex flex-col md:flex-row gap-4">
+                <!-- Search Bar -->
+                <div class="flex-grow">
+                    <div class="relative">
+                        <input type="text" id="searchInput" placeholder="Search apps by name or description..."
+                               class="w-full pl-10 pr-4 py-2 rounded-lg border border-gray-300 dark:border-gray-600
+                                      bg-white dark:bg-dark-200 text-gray-800 dark:text-gray-200 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        <i class="fas fa-search absolute left-3 top-3 text-gray-400"></i>
+                    </div>
+                </div>
+
+                <!-- Sort Order -->
+                <div class="flex items-center gap-2">
+                    <label for="sortSelect" class="text-sm font-medium text-gray-500 dark:text-gray-400 whitespace-nowrap">
+                        <i class="fas fa-arrow-down-wide-short"></i> Sort
+                    </label>
+                    <select id="sortSelect"
+                            class="pl-3 pr-8 py-2 rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-dark-200
+                                   text-gray-800 dark:text-gray-200 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 cursor-pointer">
+                        <option value="name-asc">Name (A → Z)</option>
+                        <option value="name-desc">Name (Z → A)</option>
+                        <option value="category">Category (A → Z)</option>
+                    </select>
+                </div>
+
+                <!-- App Counter -->
+                <div class="flex items-center">
+                    <span id="appCount" class="text-sm font-medium text-gray-500 dark:text-gray-400 bg-gray-100 dark:bg-dark-200 border border-gray-200 dark:border-gray-700 px-4 py-2 rounded-lg whitespace-nowrap">
+                        Loading apps...
+                    </span>
+                </div>
+            </div>
+
+            <!-- Category show/hide controls (only visible in Category view) -->
+            <div id="categoryControls" class="mt-3 flex-wrap items-center gap-3">
+                <span class="text-xs font-medium text-gray-500 dark:text-gray-400 flex items-center gap-1">
+                    <i class="fas fa-layer-group"></i> Categories
+                </span>
+                <button id="showAllCategories" type="button"
+                        class="text-xs px-3 py-1 rounded-full bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-gray-300 hover:bg-gray-300 dark:hover:bg-gray-600 transition-colors">
+                    <i class="fas fa-angles-down mr-1"></i>Show all
+                </button>
+                <button id="hideAllCategories" type="button"
+                        class="text-xs px-3 py-1 rounded-full bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-gray-300 hover:bg-gray-300 dark:hover:bg-gray-600 transition-colors">
+                    <i class="fas fa-angles-up mr-1"></i>Hide all
+                </button>
+            </div>
+
+            <!-- Tags Filter -->
+            <div id="tagsContainer" class="mt-4 flex flex-wrap gap-2">
+                <!-- Tag chips will be dynamically inserted here -->
+            </div>
+        </div>
+
+        <!-- Apps Grid -->
+        <div id="appsGrid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 w-full">
+            <!-- App cards will be dynamically inserted here -->
+        </div>
+
+        <!-- Empty State -->
+        <div id="emptyState" class="text-center py-12 hidden">
+            <i class="fas fa-toolbox text-5xl text-gray-300 dark:text-gray-600 mb-4"></i>
+            <h3 class="text-xl font-semibold text-gray-500 dark:text-gray-400">No apps found</h3>
+            <p class="text-gray-400 dark:text-gray-500 mt-2">Try a different search term or pick another tag.</p>
+        </div>
+
+        <!-- Error State -->
+        <div id="errorState" class="text-center py-12 hidden">
+            <i class="fas fa-cloud-arrow-down text-5xl text-gray-300 dark:text-gray-600 mb-4"></i>
+            <h3 class="text-xl font-semibold text-gray-500 dark:text-gray-400">Couldn't load the apps</h3>
+            <p class="text-gray-400 dark:text-gray-500 mt-2">There was a problem loading the app list. Check your connection and try again.</p>
+            <button id="retryBtn" class="mt-5 bg-blue-600 hover:bg-blue-700 text-white px-5 py-2 rounded-lg transition-colors">
+                <i class="fas fa-rotate-right mr-2"></i>Retry
+            </button>
+        </div>
+    </main>
+
+    <script>
+        (function() {
+            // ==================== CONSTANTS ====================
+            const APP_URL = 'https://nonconfirmed.com/app-library/';
+            // The app list is loaded from apps.json deployed next to this page
+            const APPS_JSON_URL = 'https://nonconfirmed.com/app-library/apps.json';
+            // Fallback: relative copy of apps.json (used for local testing / offline)
+            const LOCAL_APPS_JSON_URL = 'apps.json';
+
+            // ==================== SECURITY HELPER FUNCTIONS ====================
+            function escapeHtml(text) {
+                if (!text) return '';
+                const div = document.createElement('div');
+                div.textContent = text;
+                return div.innerHTML;
+            }
+
+            function sanitizeUrl(url) {
+                if (!url) return '#';
+                try {
+                    const parsed = new URL(url);
+                    if (!['http:', 'https:'].includes(parsed.protocol)) {
+                        return '#';
+                    }
+                    return parsed.toString();
+                } catch (e) {
+                    try {
+                        const withHttps = new URL('https://' + url);
+                        return withHttps.toString();
+                    } catch (e2) {
+                        return '#';
+                    }
+                }
+            }
+
+            // ==================== DOM ELEMENTS ====================
+            const elements = {
+                loading: document.getElementById('loading'),
+                toast: document.getElementById('toast'),
+
+                themeLight: document.getElementById('themeLight'),
+                themeDark: document.getElementById('themeDark'),
+
+                helpModal: document.getElementById('helpModal'),
+                helpButton: document.getElementById('helpButton'),
+                closeHelpModal: document.getElementById('closeHelpModal'),
+                closeHelpModalBtn: document.getElementById('closeHelpModalBtn'),
+
+                adModal: document.getElementById('adModal'),
+                closeAdModal: document.getElementById('closeAdModal'),
+                adCountdown: document.getElementById('adCountdown'),
+
+                searchInput: document.getElementById('searchInput'),
+                appCount: document.getElementById('appCount'),
+                appsGrid: document.getElementById('appsGrid'),
+                tagsContainer: document.getElementById('tagsContainer'),
+                sortSelect: document.getElementById('sortSelect'),
+                categoryControls: document.getElementById('categoryControls'),
+                showAllCategories: document.getElementById('showAllCategories'),
+                hideAllCategories: document.getElementById('hideAllCategories'),
+                emptyState: document.getElementById('emptyState'),
+                errorState: document.getElementById('errorState'),
+                retryBtn: document.getElementById('retryBtn'),
+
+                shareBtns: document.querySelectorAll('.share-btn')
+            };
+
+            // ==================== STATE ====================
+            let apps = [];
+            let currentFilterTag = null;
+            let adTimer = null;
+            let countdownTimer = null;
+
+            // Sorting / category view state
+            const SORT_MODES = ['name-asc', 'name-desc', 'category'];
+            let sortMode = 'name-asc';              // 'name-asc' | 'name-desc' | 'category'
+            let collapsedCategories = new Set();    // categories hidden in the category view
+            let renderedCategories = [];            // categories currently on screen
+
+            // ==================== UTILITIES ====================
+            function showToast(message, type = 'info') {
+                elements.toast.textContent = message;
+                elements.toast.style.background = type === 'error' ? '#dc2626' : '#333';
+                elements.toast.classList.add('show');
+                setTimeout(() => elements.toast.classList.remove('show'), 3000);
+            }
+
+            function setLoading(show) {
+                elements.loading.style.display = show ? 'flex' : 'none';
+            }
+
+            // ==================== THEME TOGGLE ====================
+            function setTheme(theme) {
+                const html = document.documentElement;
+                if (theme === 'dark') {
+                    html.classList.add('dark');
+                    elements.themeLight.classList.remove('active');
+                    elements.themeDark.classList.add('active');
+                    localStorage.setItem('theme', 'dark');
+                } else {
+                    html.classList.remove('dark');
+                    elements.themeDark.classList.remove('active');
+                    elements.themeLight.classList.add('active');
+                    localStorage.setItem('theme', 'light');
+                }
+            }
+
+            function initTheme() {
+                const savedTheme = localStorage.getItem('theme');
+                if (savedTheme === 'light') {
+                    setTheme('light');
+                } else if (savedTheme === 'dark') {
+                    setTheme('dark');
+                } else {
+                    if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+                        setTheme('dark');
+                    } else {
+                        setTheme('light');
+                    }
+                }
+            }
+
+            // ==================== APPS (loaded from apps.json) ====================
+            async function fetchJson(url) {
+                const controller = new AbortController();
+                const timeout = setTimeout(() => controller.abort(), 10000);
+                try {
+                    const response = await fetch(url, { cache: 'no-cache', signal: controller.signal });
+                    if (!response.ok) throw new Error('HTTP ' + response.status);
+                    return await response.json();
+                } finally {
+                    clearTimeout(timeout);
+                }
+            }
+
+            async function loadApps() {
+                setLoading(true);
+                elements.errorState.classList.add('hidden');
+                elements.emptyState.classList.add('hidden');
+                elements.appsGrid.classList.add('hidden');
+
+                try {
+                    let data;
+                    try {
+                        data = await fetchJson(APPS_JSON_URL);
+                    } catch (primaryError) {
+                        console.warn('Remote apps.json failed, trying local copy:', primaryError);
+                        data = await fetchJson(LOCAL_APPS_JSON_URL);
+                    }
+
+                    if (!Array.isArray(data)) {
+                        throw new Error('apps.json must contain an array of apps');
+                    }
+
+                    apps = data.filter(app => app && typeof app === 'object' && app.name && app.url);
+
+                    renderTags();
+                    renderApps();
+                    updateAppCount();
+                } catch (error) {
+                    console.error('Error loading apps:', error);
+                    showToast('Error loading the app list', 'error');
+                    apps = [];
+                    renderTags();
+                    updateAppCount();
+                    elements.errorState.classList.remove('hidden');
+                } finally {
+                    setLoading(false);
+                }
+            }
+
+            function appFaviconSrc(app) {
+                if (app.favicon) return app.favicon;
+                try {
+                    const hostname = new URL(app.url).hostname;
+                    return 'https://www.google.com/s2/favicons?domain=' + hostname + '&sz=64';
+                } catch (e) {
+                    return 'favicon.ico';
+                }
+            }
+
+            function createAppCard(app) {
+                const card = document.createElement('div');
+                card.className = 'app-card bg-white dark:bg-dark-100 rounded-lg shadow-md overflow-hidden hover:shadow-lg border border-gray-200 dark:border-gray-700';
+                if (app.id) card.dataset.id = app.id;
+
+                const link = document.createElement('a');
+                link.href = sanitizeUrl(app.url);
+                link.target = '_blank';
+                link.rel = 'noopener noreferrer';
+                link.className = 'block p-4';
+
+                const headerDiv = document.createElement('div');
+                headerDiv.className = 'flex items-start mb-2';
+
+                const faviconDiv = document.createElement('div');
+                faviconDiv.className = 'w-8 h-8 flex items-center justify-center bg-gray-100 dark:bg-dark-200 rounded mr-2 flex-shrink-0';
+
+                const faviconImg = document.createElement('img');
+                faviconImg.src = appFaviconSrc(app);
+                faviconImg.alt = '';
+                faviconImg.className = 'w-4 h-4';
+                faviconImg.loading = 'lazy';
+                faviconImg.onerror = function() {
+                    this.onerror = null;
+                    this.src = 'favicon.ico';
+                };
+
+                const titleDiv = document.createElement('div');
+                titleDiv.className = 'flex-1 min-w-0';
+
+                const title = document.createElement('h3');
+                title.className = 'font-semibold text-gray-800 dark:text-gray-200 truncate';
+                title.textContent = app.name;
+
+                const domain = document.createElement('p');
+                domain.className = 'text-xs text-gray-500 dark:text-gray-400 truncate';
+                try {
+                    const urlObj = new URL(app.url);
+                    domain.textContent = urlObj.hostname;
+                } catch (e) {
+                    domain.textContent = app.url;
+                }
+
+                const description = document.createElement('p');
+                description.className = 'text-sm text-gray-600 dark:text-gray-300 mb-2 line-clamp-2';
+                description.textContent = app.description || '';
+
+                faviconDiv.appendChild(faviconImg);
+                titleDiv.appendChild(title);
+                titleDiv.appendChild(domain);
+                headerDiv.appendChild(faviconDiv);
+                headerDiv.appendChild(titleDiv);
+
+                link.appendChild(headerDiv);
+                link.appendChild(description);
+
+                const bottomDiv = document.createElement('div');
+                bottomDiv.className = 'px-4 pb-3';
+
+                const tagsDiv = document.createElement('div');
+                tagsDiv.className = 'flex flex-wrap gap-1';
+
+                if (Array.isArray(app.tags)) {
+                    app.tags.forEach(tag => {
+                        if (!tag) return;
+                        const tagSpan = document.createElement('span');
+                        tagSpan.className = 'tag text-xs px-2 py-1 bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-200 rounded-full cursor-pointer';
+                        tagSpan.dataset.tag = tag;
+                        tagSpan.textContent = tag;
+                        tagSpan.addEventListener('click', (e) => {
+                            e.preventDefault();
+                            e.stopPropagation();
+                            filterByTag(tag);
+                        });
+                        tagsDiv.appendChild(tagSpan);
+                    });
+                }
+
+                bottomDiv.appendChild(tagsDiv);
+
+                card.appendChild(link);
+                card.appendChild(bottomDiv);
+
+                return card;
+            }
+
+            // ==================== SORTING & CATEGORIES ====================
+            function persistSortMode() {
+                localStorage.setItem('appLibrarySort', sortMode);
+            }
+
+            function persistCollapsedCategories() {
+                localStorage.setItem('appLibraryCollapsedCategories', JSON.stringify(Array.from(collapsedCategories)));
+            }
+
+            function initSortPreferences() {
+                const savedSort = localStorage.getItem('appLibrarySort');
+                if (SORT_MODES.includes(savedSort)) {
+                    sortMode = savedSort;
+                }
+                elements.sortSelect.value = sortMode;
+
+                try {
+                    const savedCollapsed = JSON.parse(localStorage.getItem('appLibraryCollapsedCategories') || '[]');
+                    if (Array.isArray(savedCollapsed)) {
+                        collapsedCategories = new Set(savedCollapsed.filter(name => typeof name === 'string'));
+                    }
+                } catch (e) {
+                    collapsedCategories = new Set();
+                }
+            }
+
+            // Every app belongs to exactly one category: the explicit "category"
+            // field from apps.json when present, otherwise its alphabetically first tag.
+            function appCategory(app) {
+                if (typeof app.category === 'string' && app.category.trim()) {
+                    return app.category.trim();
+                }
+                if (Array.isArray(app.tags)) {
+                    const tags = app.tags
+                        .filter(tag => typeof tag === 'string' && tag.trim())
+                        .map(tag => tag.trim());
+                    if (tags.length) {
+                        return tags.sort((a, b) => a.localeCompare(b, undefined, { sensitivity: 'base' }))[0];
+                    }
+                }
+                return 'Other';
+            }
+
+            function sortByName(list, direction) {
+                const sorted = [...list].sort((a, b) =>
+                    String(a.name).localeCompare(String(b.name), undefined, { sensitivity: 'base' }));
+                return direction === 'desc' ? sorted.reverse() : sorted;
+            }
+
+            function setCategoryExpanded(headerBtn, grid, expanded) {
+                headerBtn.setAttribute('aria-expanded', String(expanded));
+                grid.classList.toggle('hidden', !expanded);
+            }
+
+            function buildCategorySection(categoryName, list) {
+                const isCollapsed = collapsedCategories.has(categoryName);
+
+                const section = document.createElement('section');
+                section.className = 'category-section';
+
+                const headerBtn = document.createElement('button');
+                headerBtn.type = 'button';
+                headerBtn.dataset.category = categoryName;
+                headerBtn.setAttribute('aria-expanded', String(!isCollapsed));
+                headerBtn.className = 'category-header w-full flex items-center gap-2 px-3 py-2 rounded-lg bg-white dark:bg-dark-100 border border-gray-200 dark:border-gray-700 shadow-sm hover:bg-gray-50 dark:hover:bg-dark-200 transition-colors text-left';
+
+                const chevron = document.createElement('i');
+                chevron.className = 'chevron fas fa-chevron-down text-xs text-gray-400 flex-shrink-0';
+
+                const folderIcon = document.createElement('i');
+                folderIcon.className = 'fas fa-folder-open text-blue-500 flex-shrink-0';
+
+                const nameSpan = document.createElement('span');
+                nameSpan.className = 'font-semibold text-gray-800 dark:text-gray-200';
+                nameSpan.textContent = categoryName;
+
+                const countSpan = document.createElement('span');
+                countSpan.className = 'text-xs text-gray-500 dark:text-gray-400';
+                countSpan.textContent = list.length + (list.length === 1 ? ' app' : ' apps');
+
+                headerBtn.appendChild(chevron);
+                headerBtn.appendChild(folderIcon);
+                headerBtn.appendChild(nameSpan);
+                headerBtn.appendChild(countSpan);
+
+                const grid = document.createElement('div');
+                grid.className = 'category-grid' + (isCollapsed ? ' hidden' : '');
+                list.forEach(app => grid.appendChild(createAppCard(app)));
+
+                headerBtn.addEventListener('click', () => {
+                    const expanded = headerBtn.getAttribute('aria-expanded') === 'true';
+                    setCategoryExpanded(headerBtn, grid, !expanded);
+                    if (expanded) {
+                        collapsedCategories.add(categoryName);
+                    } else {
+                        collapsedCategories.delete(categoryName);
+                    }
+                    persistCollapsedCategories();
+                });
+
+                section.appendChild(headerBtn);
+                section.appendChild(grid);
+                return section;
+            }
+
+            function renderApps() {
+                const searchTerm = elements.searchInput.value.toLowerCase().trim();
+
+                const filteredApps = apps.filter(app => {
+                    const matchesSearch = !searchTerm ||
+                        app.name.toLowerCase().includes(searchTerm) ||
+                        (app.description || '').toLowerCase().includes(searchTerm);
+                    const matchesTag = !currentFilterTag || (Array.isArray(app.tags) && app.tags.includes(currentFilterTag));
+                    return matchesSearch && matchesTag;
+                });
+
+                elements.appsGrid.innerHTML = '';
+
+                if (filteredApps.length === 0) {
+                    elements.emptyState.classList.remove('hidden');
+                    elements.appsGrid.classList.add('hidden');
+                    elements.categoryControls.classList.remove('visible');
+                    renderedCategories = [];
+                    return;
+                }
+
+                elements.emptyState.classList.add('hidden');
+                elements.appsGrid.classList.remove('hidden');
+
+                if (sortMode === 'category') {
+                    // Group the apps under alphabetically sorted category headings
+                    const groups = new Map();
+                    filteredApps.forEach(app => {
+                        const category = appCategory(app);
+                        if (!groups.has(category)) groups.set(category, []);
+                        groups.get(category).push(app);
+                    });
+
+                    renderedCategories = Array.from(groups.keys()).sort((a, b) =>
+                        a.localeCompare(b, undefined, { sensitivity: 'base' }));
+
+                    elements.appsGrid.className = 'flex flex-col gap-3 w-full';
+                    renderedCategories.forEach(category => {
+                        elements.appsGrid.appendChild(
+                            buildCategorySection(category, sortByName(groups.get(category)))
+                        );
+                    });
+                    elements.categoryControls.classList.add('visible');
+                } else {
+                    renderedCategories = [];
+                    elements.appsGrid.className = 'grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 w-full';
+                    sortByName(filteredApps, sortMode === 'name-desc' ? 'desc' : 'asc')
+                        .forEach(app => elements.appsGrid.appendChild(createAppCard(app)));
+                    elements.categoryControls.classList.remove('visible');
+                }
+            }
+
+            function renderTags() {
+                const tagCounts = {};
+                apps.forEach(app => {
+                    if (Array.isArray(app.tags)) {
+                        app.tags.forEach(tag => {
+                            if (tag) {
+                                tagCounts[tag] = (tagCounts[tag] || 0) + 1;
+                            }
+                        });
+                    }
+                });
+
+                const sortedTags = Object.keys(tagCounts).sort();
+
+                elements.tagsContainer.innerHTML = '';
+
+                const allTag = document.createElement('span');
+                allTag.className = `tag text-xs px-3 py-1 rounded-full cursor-pointer transition-colors ${!currentFilterTag ?
+                    'bg-blue-600 text-white' :
+                    'bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-gray-300 hover:bg-gray-300 dark:hover:bg-gray-600'}`;
+                allTag.textContent = 'All';
+                allTag.addEventListener('click', () => filterByTag(null));
+                elements.tagsContainer.appendChild(allTag);
+
+                sortedTags.forEach(tag => {
+                    const tagEl = document.createElement('span');
+                    tagEl.className = `tag text-xs px-3 py-1 rounded-full cursor-pointer transition-colors ${currentFilterTag === tag ?
+                        'bg-blue-600 text-white' :
+                        'bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-gray-300 hover:bg-gray-300 dark:hover:bg-gray-600'}`;
+                    tagEl.textContent = `${tag} (${tagCounts[tag]})`;
+                    tagEl.addEventListener('click', () => filterByTag(tag));
+                    elements.tagsContainer.appendChild(tagEl);
+                });
+            }
+
+            function filterByTag(tag) {
+                currentFilterTag = tag;
+                renderApps();
+                renderTags();
+            }
+
+            function updateAppCount() {
+                if (!apps.length) {
+                    elements.appCount.textContent = 'No apps';
+                    return;
+                }
+                elements.appCount.textContent = apps.length + (apps.length === 1 ? ' free app' : ' free apps');
+            }
+
+            // ==================== ADS ====================
+            const fallbackAds = [
+                { url: 'https://nonconfirmed.com/app/dataset-toolset/', img: 'https://nonconfirmed.com/images/dataset-toolset-square.png', title: 'Dataset toolset' },
+                { url: 'https://nonconfirmed.com/app/universal-units-converter/', img: 'https://nonconfirmed.com/images/universal-units-converter-ad.png', title: 'Universal Units Converter' },
+                { url: 'https://nonconfirmed.com/app/calc/', img: 'https://nonconfirmed.com/images/calc-on-steroids-ad.png', title: 'Calculator on Steroids' },
+                { url: 'https://nonconfirmed.com/app/invoices/', img: 'https://nonconfirmed.com/images/invoices-on-steroids-ad.png', title: 'Invoices on Steroids' }
+            ];
+
+            function loadAds(containerId) {
+                const container = document.getElementById(containerId);
+                if (!container) return;
+
+                fetch('/ads/ads.json')
+                    .then(response => {
+                        if (!response.ok) throw new Error('Failed to load ads');
+                        return response.json();
+                    })
+                    .then(ads => {
+                        displayAds(container, ads);
+                    })
+                    .catch(() => {
+                        displayAds(container, fallbackAds);
+                    });
+            }
+
+            function displayAds(container, ads) {
+                const shuffled = [...ads].sort(() => 0.5 - Math.random()).slice(0, 4);
+
+                let html = '';
+                shuffled.forEach(ad => {
+                    const safeUrl = escapeHtml(ad.url || ad.targetUrl);
+                    const safeImg = escapeHtml(ad.img || ad.imageUrl);
+                    const safeTitle = escapeHtml(ad.title || 'Advertisement');
+
+                    html += `
+                        <div class="ad-item">
+                            <a href="${safeUrl}" target="_blank" rel="noopener" class="block">
+                                <img src="${safeImg}" alt="${safeTitle}" loading="lazy">
+                                <p class="mt-2 text-sm text-gray-600 dark:text-gray-400">${safeTitle}</p>
+                            </a>
+                        </div>
+                    `;
+                });
+
+                container.innerHTML = html;
+            }
+
+            function showAdModal() {
+                elements.adModal.style.display = 'flex';
+
+                let seconds = 15;
+                elements.adCountdown.textContent = seconds;
+
+                if (countdownTimer) clearInterval(countdownTimer);
+
+                countdownTimer = setInterval(() => {
+                    seconds--;
+                    elements.adCountdown.textContent = seconds;
+
+                    if (seconds <= 0) {
+                        clearInterval(countdownTimer);
+                        hideAdModal();
+                    }
+                }, 1000);
+            }
+
+            function hideAdModal() {
+                elements.adModal.style.display = 'none';
+                clearInterval(countdownTimer);
+                startAdTimer();
+            }
+
+            function startAdTimer() {
+                if (adTimer) clearTimeout(adTimer);
+                adTimer = setTimeout(() => showAdModal(), 15 * 60 * 1000);
+            }
+
+            // ==================== MODAL FUNCTIONS ====================
+            function showModal(modal) {
+                if (modal) modal.style.display = 'flex';
+            }
+
+            function hideModal(modal) {
+                if (modal) modal.style.display = 'none';
+            }
+
+            // ==================== SOCIAL SHARING ====================
+            function shareApp(platform) {
+                const url = encodeURIComponent(APP_URL);
+                const text = encodeURIComponent('Check out App Library - a curated library of free online tools!');
+
+                let shareUrl;
+
+                switch(platform) {
+                    case 'twitter':
+                        shareUrl = `https://twitter.com/intent/tweet?text=${text}&url=${url}`;
+                        break;
+                    case 'facebook':
+                        shareUrl = `https://www.facebook.com/sharer/sharer.php?u=${url}`;
+                        break;
+                    case 'linkedin':
+                        shareUrl = `https://www.linkedin.com/sharing/share-offsite/?url=${url}`;
+                        break;
+                    case 'whatsapp':
+                        shareUrl = `https://wa.me/?text=${text}%20${url}`;
+                        break;
+                    case 'reddit':
+                        shareUrl = `https://reddit.com/submit?url=${url}&title=${text}`;
+                        break;
+                    default:
+                        return;
+                }
+
+                window.open(shareUrl, '_blank', 'noopener,noreferrer');
+            }
+
+            // ==================== EVENT LISTENERS ====================
+            function setupEventListeners() {
+                elements.themeLight.addEventListener('click', () => setTheme('light'));
+                elements.themeDark.addEventListener('click', () => setTheme('dark'));
+
+                elements.helpButton.addEventListener('click', () => showModal(elements.helpModal));
+                elements.closeHelpModal.addEventListener('click', () => hideModal(elements.helpModal));
+                elements.closeHelpModalBtn.addEventListener('click', () => hideModal(elements.helpModal));
+
+                elements.closeAdModal.addEventListener('click', hideAdModal);
+
+                elements.retryBtn.addEventListener('click', loadApps);
+
+                let searchTimeout;
+                elements.searchInput.addEventListener('input', () => {
+                    clearTimeout(searchTimeout);
+                    searchTimeout = setTimeout(() => {
+                        renderApps();
+                    }, 300);
+                });
+
+                elements.sortSelect.addEventListener('change', () => {
+                    sortMode = elements.sortSelect.value;
+                    persistSortMode();
+                    renderApps();
+                });
+
+                elements.showAllCategories.addEventListener('click', () => {
+                    collapsedCategories.clear();
+                    persistCollapsedCategories();
+                    renderApps();
+                });
+
+                elements.hideAllCategories.addEventListener('click', () => {
+                    renderedCategories.forEach(category => collapsedCategories.add(category));
+                    persistCollapsedCategories();
+                    renderApps();
+                });
+
+                elements.shareBtns.forEach(btn => {
+                    btn.addEventListener('click', (e) => {
+                        e.preventDefault();
+                        shareApp(btn.dataset.platform);
+                    });
+                });
+
+                window.addEventListener('click', (e) => {
+                    if (e.target === elements.helpModal) hideModal(elements.helpModal);
+                    if (e.target === elements.adModal) hideAdModal();
+                });
+
+                document.addEventListener('keydown', (e) => {
+                    if (e.key === 'Escape') {
+                        if (elements.helpModal.style.display === 'flex') hideModal(elements.helpModal);
+                        if (elements.adModal.style.display === 'flex') hideAdModal();
+                    }
+                });
+            }
+
+            // ==================== INITIALIZE ====================
+            function init() {
+                initTheme();
+                initSortPreferences();
+                setupEventListeners();
+
+                loadApps();
+
+                loadAds('helpAds');
+                loadAds('adModalContent');
+
+                startAdTimer();
+            }
+
+            document.addEventListener('DOMContentLoaded', init);
+        })();
+    </script>
+</body>
+</html>

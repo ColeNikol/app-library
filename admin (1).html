@@ -1,0 +1,1102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>App Library Admin (Offline)</title>
+<!--
+    App Library - Offline Admin
+
+    A single, self-contained HTML file for editing apps.json without any
+    server, PHP or internet connection. Open it straight from disk
+    (double-click) next to apps.json.
+
+    How it works:
+      - "Open apps.json" uses the File System Access API (Chrome / Edge /
+        Opera) which allows saving changes directly back to the same file.
+      - In Firefox / Safari it falls back to a regular file picker; saving
+        then downloads apps.json, which you copy back over the old file.
+      - Drag & drop apps.json onto the page, or paste JSON, also work.
+    Icon handling is identical to index.html / bookmarks.html:
+      stored favicon -> site's own /favicon.ico, /favicon.png, /logo.png or
+      /icon.png -> Google's favicon service -> local favicon.ico.
+
+    App Library is created by Stojan Nikolovski (aka ColeN, aka ColeNikol
+    or simply just "C") for the NonConfirmed.com
+-->
+<style>
+    :root {
+        --bg: #f1f5f9;
+        --bg-grad: linear-gradient(145deg, #f8fafc 0%, #f1f5f9 100%);
+        --card: #ffffff;
+        --text: #1e293b;
+        --muted: #64748b;
+        --faint: #94a3b8;
+        --border: #e2e8f0;
+        --border-strong: #cbd5e1;
+        --accent: #2563eb;
+        --accent-hover: #1d4ed8;
+        --accent-soft: #eff6ff;
+        --danger: #dc2626;
+        --danger-hover: #b91c1c;
+        --danger-soft: #fef2f2;
+        --ok: #16a34a;
+        --ok-soft: #f0fdf4;
+        --warn-soft: #fffbeb;
+        --input-bg: #ffffff;
+        --hover-row: #f8fafc;
+        --shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.12);
+        --chip-bg: #f1f5f9;
+        --drop-overlay: rgba(37, 99, 235, 0.12);
+    }
+    html.dark {
+        --bg: #0b1220;
+        --bg-grad: linear-gradient(145deg, #0f172a 0%, #0b1220 100%);
+        --card: #162032;
+        --text: #e2e8f0;
+        --muted: #94a3b8;
+        --faint: #64748b;
+        --border: #273449;
+        --border-strong: #334155;
+        --accent: #3b82f6;
+        --accent-hover: #2563eb;
+        --accent-soft: #1e3a5f;
+        --danger: #ef4444;
+        --danger-hover: #dc2626;
+        --danger-soft: #331a1a;
+        --ok: #22c55e;
+        --ok-soft: #14301f;
+        --warn-soft: #332a14;
+        --input-bg: #0f1828;
+        --hover-row: #1b2740;
+        --shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.5);
+        --chip-bg: #1e293b;
+        --drop-overlay: rgba(59, 130, 246, 0.15);
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        background: var(--bg-grad);
+        background-attachment: fixed;
+        color: var(--text);
+        min-height: 100vh;
+        font-size: 15px;
+        line-height: 1.45;
+    }
+    button { font-family: inherit; }
+
+    /* ---------- Header ---------- */
+    header {
+        position: sticky; top: 0; z-index: 30;
+        background: var(--card);
+        box-shadow: 0 1px 3px rgba(15, 23, 42, 0.1);
+        padding: 10px 16px;
+        display: flex; align-items: center; justify-content: space-between; gap: 12px;
+        flex-wrap: wrap;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
+    .brand img { width: 40px; height: 40px; border-radius: 10px; box-shadow: 0 2px 6px rgba(15,23,42,.18); flex-shrink: 0; }
+    .brand h1 { font-size: 17px; margin: 0; color: var(--accent); white-space: nowrap; }
+    .brand .sub { font-size: 12px; font-weight: 400; color: var(--muted); }
+    .offline-badge {
+        font-size: 10px; font-weight: 600; letter-spacing: .4px; text-transform: uppercase;
+        color: var(--muted); border: 1px solid var(--border-strong);
+        padding: 2px 7px; border-radius: 999px; margin-left: 6px; white-space: nowrap;
+    }
+    .header-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+
+    /* ---------- Buttons ---------- */
+    .btn {
+        display: inline-flex; align-items: center; gap: 6px;
+        border: 1px solid var(--border-strong); background: var(--card); color: var(--text);
+        padding: 7px 13px; border-radius: 9px; font-size: 13.5px; font-weight: 500;
+        cursor: pointer; transition: background .15s, border-color .15s, color .15s;
+        white-space: nowrap;
+    }
+    .btn:hover { background: var(--hover-row); }
+    .btn:disabled { opacity: .45; cursor: not-allowed; }
+    .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .btn.primary:hover:not(:disabled) { background: var(--accent-hover); border-color: var(--accent-hover); }
+    .btn.danger { background: var(--danger); border-color: var(--danger); color: #fff; }
+    .btn.danger:hover { background: var(--danger-hover); border-color: var(--danger-hover); }
+    .btn.ghost { border-color: transparent; background: transparent; color: var(--muted); }
+    .btn.ghost:hover { color: var(--accent); background: var(--accent-soft); }
+    .btn svg { width: 15px; height: 15px; flex-shrink: 0; }
+    .btn .dot {
+        width: 8px; height: 8px; border-radius: 50%; background: #f59e0b;
+        display: none; margin-left: 2px;
+    }
+    .btn .dot.show { display: inline-block; }
+
+    /* ---------- Layout ---------- */
+    main { max-width: 980px; margin: 0 auto; padding: 18px 16px 60px; }
+    .toolbar {
+        display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+        margin-bottom: 14px;
+    }
+    .search-wrap { position: relative; flex: 1 1 220px; max-width: 380px; }
+    .search-wrap svg {
+        position: absolute; left: 10px; top: 50%; transform: translateY(-50%);
+        width: 15px; height: 15px; color: var(--faint); pointer-events: none;
+    }
+    .search-wrap input {
+        width: 100%; padding: 8px 12px 8px 32px; border-radius: 9px;
+        border: 1px solid var(--border-strong); background: var(--input-bg); color: var(--text);
+        font-size: 13.5px; outline: none;
+    }
+    .search-wrap input:focus { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-soft); }
+    .file-chip {
+        display: inline-flex; align-items: center; gap: 6px;
+        font-size: 12.5px; color: var(--muted);
+        background: var(--card); border: 1px solid var(--border);
+        padding: 6px 11px; border-radius: 999px; max-width: 260px;
+    }
+    .file-chip span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .file-chip .dirty-dot { width: 7px; height: 7px; border-radius: 50%; background: #f59e0b; display: none; flex-shrink: 0; }
+    .file-chip .dirty-dot.show { display: inline-block; }
+    .count { font-size: 13px; color: var(--muted); white-space: nowrap; }
+
+    /* ---------- Empty state / drop zone ---------- */
+    #emptyState {
+        background: var(--card); border: 2px dashed var(--border-strong);
+        border-radius: 18px; padding: 48px 24px; text-align: center; margin-top: 30px;
+    }
+    #emptyState h2 { margin: 14px 0 6px; font-size: 19px; }
+    #emptyState p { margin: 0 0 20px; color: var(--muted); font-size: 14px; }
+    #emptyState .actions { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+    #emptyState svg.big { width: 52px; height: 52px; color: var(--faint); }
+
+    /* ---------- App rows ---------- */
+    #listWrap {
+        background: var(--card); border: 1px solid var(--border);
+        border-radius: 16px; box-shadow: var(--shadow); overflow: hidden;
+    }
+    .row {
+        display: flex; align-items: center; gap: 12px;
+        padding: 10px 16px; border-bottom: 1px solid var(--border);
+        transition: background .12s;
+    }
+    .row:last-child { border-bottom: none; }
+    .row:hover { background: var(--hover-row); }
+    .row.hidden { display: none; }
+    .row-icon {
+        width: 30px; height: 30px; border-radius: 8px; flex-shrink: 0;
+        background: var(--chip-bg); object-fit: contain; padding: 4px;
+    }
+    .row-main { flex: 1; min-width: 0; }
+    .row-name { font-weight: 600; font-size: 14.5px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .row-url {
+        font-size: 12.5px; color: var(--accent); text-decoration: none;
+        overflow: hidden; text-overflow: ellipsis; white-space: nowrap; display: block; max-width: 100%;
+    }
+    .row-url:hover { text-decoration: underline; }
+    .row-tags { display: flex; gap: 5px; flex-wrap: wrap; margin-top: 3px; }
+    .chip {
+        font-size: 11px; color: var(--muted); background: var(--chip-bg);
+        padding: 1px 8px; border-radius: 999px; white-space: nowrap;
+    }
+    .row-actions { display: flex; gap: 4px; flex-shrink: 0; }
+    .icon-btn {
+        width: 32px; height: 32px; border-radius: 8px; border: none; background: transparent;
+        color: var(--muted); cursor: pointer; display: inline-flex; align-items: center; justify-content: center;
+        transition: background .12s, color .12s;
+    }
+    .icon-btn svg { width: 15px; height: 15px; }
+    .icon-btn:hover { background: var(--accent-soft); color: var(--accent); }
+    .icon-btn.del:hover { background: var(--danger-soft); color: var(--danger); }
+    .no-results { padding: 26px; text-align: center; color: var(--muted); font-size: 14px; }
+
+    /* ---------- Modals ---------- */
+    .modal-backdrop {
+        position: fixed; inset: 0; z-index: 50;
+        background: rgba(15, 23, 42, 0.55);
+        display: none; align-items: flex-start; justify-content: center;
+        padding: 40px 16px; overflow-y: auto;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+        background: var(--card); border: 1px solid var(--border);
+        border-radius: 16px; box-shadow: var(--shadow);
+        width: 100%; max-width: 560px; padding: 22px;
+        animation: pop .16s ease-out;
+    }
+    @keyframes pop { from { transform: scale(.97); opacity: .6; } to { transform: scale(1); opacity: 1; } }
+    .modal h2 { margin: 0 0 16px; font-size: 17px; display: flex; align-items: center; gap: 8px; }
+    .modal h2 svg { width: 17px; height: 17px; color: var(--accent); }
+    .field { margin-bottom: 13px; }
+    .field label { display: block; font-size: 12.5px; font-weight: 600; color: var(--muted); margin-bottom: 5px; }
+    .field input[type="text"], .field textarea, .field select {
+        width: 100%; padding: 8px 11px; border-radius: 9px; font-size: 14px;
+        border: 1px solid var(--border-strong); background: var(--input-bg); color: var(--text);
+        outline: none; font-family: inherit;
+    }
+    .field input:focus, .field textarea:focus { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-soft); }
+    .field textarea { resize: vertical; min-height: 58px; }
+    .field .hint { font-size: 11.5px; color: var(--faint); margin-top: 4px; }
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    @media (max-width: 560px) { .two-col { grid-template-columns: 1fr; } }
+    .favicon-line { display: flex; align-items: center; gap: 8px; }
+    .favicon-line img {
+        width: 30px; height: 30px; border-radius: 8px; background: var(--chip-bg);
+        object-fit: contain; padding: 4px; flex-shrink: 0;
+    }
+    .favicon-line input { flex: 1; min-width: 0; }
+    .modal-foot { display: flex; align-items: center; gap: 10px; margin-top: 18px; }
+    .modal-foot .spacer { flex: 1; }
+    .form-error {
+        display: none; background: var(--danger-soft); color: var(--danger);
+        border: 1px solid var(--danger); border-radius: 9px;
+        font-size: 13px; padding: 8px 12px; margin-bottom: 13px;
+    }
+    .form-error.show { display: block; }
+
+    /* ---------- Toasts ---------- */
+    #toasts { position: fixed; right: 16px; bottom: 16px; z-index: 90; display: flex; flex-direction: column; gap: 8px; }
+    .toast {
+        background: var(--card); color: var(--text); border: 1px solid var(--border);
+        border-left: 4px solid var(--ok); border-radius: 10px; box-shadow: var(--shadow);
+        padding: 10px 14px; font-size: 13.5px; max-width: 340px;
+        animation: slide-in .2s ease-out;
+    }
+    .toast.error { border-left-color: var(--danger); }
+    .toast.info { border-left-color: var(--accent); }
+    @keyframes slide-in { from { transform: translateX(20px); opacity: 0; } to { transform: none; opacity: 1; } }
+
+    /* ---------- Drop overlay ---------- */
+    #dropOverlay {
+        position: fixed; inset: 0; z-index: 100; background: var(--drop-overlay);
+        border: 3px dashed var(--accent); display: none;
+        align-items: center; justify-content: center; pointer-events: none;
+    }
+    #dropOverlay.show { display: flex; }
+    #dropOverlay .box {
+        background: var(--card); border-radius: 16px; padding: 26px 40px;
+        font-size: 16px; font-weight: 600; box-shadow: var(--shadow);
+    }
+
+    footer.note {
+        max-width: 980px; margin: 18px auto 0; padding: 0 16px 30px;
+        font-size: 12px; color: var(--faint); line-height: 1.6;
+    }
+    footer.note strong { color: var(--muted); }
+    kbd {
+        font-family: inherit; font-size: 11px; background: var(--chip-bg);
+        border: 1px solid var(--border-strong); border-radius: 4px; padding: 0 5px;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <div class="brand">
+        <img src="favicon.png" alt="App Library logo" id="brandLogo">
+        <h1>App Library <span class="sub">Admin</span><span class="offline-badge">offline</span></h1>
+    </div>
+    <div class="header-actions">
+        <button class="btn ghost" id="themeBtn" title="Toggle light / dark theme">
+            <svg id="iconTheme" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+        <button class="btn" id="openBtn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9a3 3 0 0 1 3-3h4l2 2h8a3 3 0 0 1 3 3v7a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3z"/></svg>
+            Open apps.json
+        </button>
+        <button class="btn" id="backupBtn" disabled title="Download the apps.json as it was when you opened it (apps.json.bak)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 21h16"/></svg>
+            Backup
+        </button>
+        <button class="btn primary" id="saveBtn" disabled>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><path d="M17 21v-8H7v8M7 3v5h8"/></svg>
+            <span id="saveLabel">Save</span>
+            <span class="dot" id="saveDot"></span>
+        </button>
+    </div>
+</header>
+
+<main>
+    <div class="toolbar" id="toolbar" style="display:none">
+        <div class="search-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+            <input type="text" id="filterInput" placeholder="Filter by name, URL or tag...">
+        </div>
+        <button class="btn primary" id="addBtn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
+            Add app
+        </button>
+        <div class="file-chip" id="fileChip" title="">
+            <span id="fileName"></span>
+            <span class="dirty-dot" id="fileDirty"></span>
+        </div>
+        <div class="count" id="countText"></div>
+    </div>
+
+    <div id="emptyState">
+        <svg class="big" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 15h6M9 11h2"/></svg>
+        <h2>No file opened</h2>
+        <p>Open the <strong>apps.json</strong> that sits next to <strong>index.html</strong> to start editing.<br>
+           You can also drag &amp; drop the file anywhere on this page.</p>
+        <div class="actions">
+            <button class="btn primary" id="emptyOpenBtn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9a3 3 0 0 1 3-3h4l2 2h8a3 3 0 0 1 3 3v7a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3z"/></svg>
+                Open apps.json
+            </button>
+            <button class="btn" id="emptyPasteBtn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/></svg>
+                Paste JSON
+            </button>
+        </div>
+    </div>
+
+    <div id="listWrap" style="display:none">
+        <div id="rows"></div>
+        <div class="no-results" id="noResults" style="display:none">No apps match the filter.</div>
+    </div>
+</main>
+
+<footer class="note" id="footerNote">
+    <strong>Offline editor.</strong> Nothing is uploaded - the file is read and written on your computer.
+    In Chrome / Edge, <em>Save</em> writes straight back to the opened apps.json (press <kbd>Ctrl</kbd>+<kbd>S</kbd>).
+    In other browsers, <em>Save</em> downloads apps.json - replace the old file with the downloaded one and
+    upload it next to index.html; the site re-fetches apps.json on every visit. <em>Backup</em> downloads
+    <strong>apps.json.bak</strong>, a copy of the file exactly as it was when you opened it.
+</footer>
+
+<!-- Add / edit modal -->
+<div class="modal-backdrop" id="formModal">
+    <div class="modal" role="dialog" aria-modal="true">
+        <h2>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>
+            <span id="formTitle">Add app</span>
+        </h2>
+        <div class="form-error" id="formError"></div>
+
+        <div class="field">
+            <label for="fName">Name *</label>
+            <input type="text" id="fName" placeholder="My favourite tool">
+        </div>
+
+        <div class="field">
+            <label for="fUrl">URL *</label>
+            <input type="text" id="fUrl" placeholder="https://example.com">
+            <div class="hint">"https://" is added automatically if missing.</div>
+        </div>
+
+        <div class="field">
+            <label for="fDescription">Description</label>
+            <textarea id="fDescription" placeholder="What does this app do?"></textarea>
+        </div>
+
+        <div class="two-col">
+            <div class="field">
+                <label for="fTags">Tags (comma separated, max 3)</label>
+                <input type="text" id="fTags" placeholder="tools, web, AI">
+            </div>
+            <div class="field">
+                <label for="fFavicon">Icon URL</label>
+                <div class="favicon-line">
+                    <img id="fIconPreview" src="favicon.ico" alt="">
+                    <input type="text" id="fFavicon" placeholder="empty = auto">
+                </div>
+                <div class="hint">
+                    Auto-detect tries the site's own /favicon.ico, /favicon.png, /logo.png, /icon.png,
+                    then Google's favicon service - same as the live site.
+                </div>
+                <button type="button" class="btn" id="detectBtn" style="margin-top:6px">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+                    Detect icon
+                </button>
+            </div>
+        </div>
+
+        <div class="modal-foot">
+            <button class="btn primary" id="formSaveBtn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><path d="M17 21v-8H7v8M7 3v5h8"/></svg>
+                <span id="formSaveLabel">Add app</span>
+            </button>
+            <button class="btn ghost" id="formCancelBtn">Cancel</button>
+            <div class="spacer"></div>
+            <button class="btn danger" id="formDeleteBtn" style="display:none">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M8 6V4a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v2M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/></svg>
+                Delete
+            </button>
+        </div>
+    </div>
+</div>
+
+<!-- Delete confirm modal -->
+<div class="modal-backdrop" id="confirmModal">
+    <div class="modal" role="dialog" aria-modal="true" style="max-width:430px">
+        <h2>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color:var(--danger)"><path d="M3 6h18M8 6V4a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v2M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/></svg>
+            Delete app
+        </h2>
+        <p id="confirmText" style="margin:0 0 18px;font-size:14px;color:var(--muted)"></p>
+        <div class="modal-foot">
+            <button class="btn danger" id="confirmYesBtn">Delete</button>
+            <button class="btn ghost" id="confirmNoBtn">Cancel</button>
+        </div>
+    </div>
+</div>
+
+<!-- Paste JSON modal -->
+<div class="modal-backdrop" id="pasteModal">
+    <div class="modal" role="dialog" aria-modal="true">
+        <h2>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/></svg>
+            Paste apps.json content
+        </h2>
+        <div class="form-error" id="pasteError"></div>
+        <div class="field">
+            <textarea id="pasteArea" rows="10" placeholder='[ { "id": "1", "name": "...", "url": "https://..." }, ... ]' style="font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px"></textarea>
+        </div>
+        <div class="modal-foot">
+            <button class="btn primary" id="pasteLoadBtn">Load</button>
+            <button class="btn ghost" id="pasteCancelBtn">Cancel</button>
+        </div>
+    </div>
+</div>
+
+<div id="dropOverlay"><div class="box">Drop apps.json to open it</div></div>
+<div id="toasts"></div>
+
+<input type="file" id="fileInput" accept=".json,application/json" style="display:none">
+
+<script>
+'use strict';
+
+/* ==================== state ==================== */
+
+var state = {
+    apps: [],            // live, editable copies of the entries
+    fileName: '',        // display name of the loaded file
+    handle: null,        // FileSystemFileHandle when available
+    originalText: '',    // file content exactly as loaded (for the backup)
+    dirty: false,
+    editingIndex: -1     // index being edited in the form, -1 = new entry
+};
+
+var PLACEHOLDER_ICON = 'data:image/svg+xml;utf8,' + encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>'
+);
+
+var supportsFsApi = typeof window.showOpenFilePicker === 'function';
+
+/* ==================== tiny helpers ==================== */
+
+function $(id) { return document.getElementById(id); }
+
+function toast(msg, kind) {
+    var t = document.createElement('div');
+    t.className = 'toast' + (kind ? ' ' + kind : '');
+    t.textContent = msg;
+    $('toasts').appendChild(t);
+    setTimeout(function () {
+        t.style.opacity = '0';
+        t.style.transition = 'opacity .3s';
+        setTimeout(function () { t.remove(); }, 320);
+    }, 3200);
+}
+
+function googleS2(url) {
+    try {
+        return 'https://www.google.com/s2/favicons?domain=' + new URL(url).hostname + '&sz=64';
+    } catch (e) {
+        return '';
+    }
+}
+
+/* Display chain - identical to index.html:
+   stored favicon -> Google s2 -> local favicon.ico (onerror, then placeholder) */
+function iconSrcFor(app) {
+    if (app && app.favicon) return app.favicon;
+    var s = app ? googleS2(app.url) : '';
+    return s || 'favicon.ico';
+}
+
+function makeIconImg(app) {
+    var img = document.createElement('img');
+    img.className = 'row-icon';
+    img.alt = '';
+    img.loading = 'lazy';
+    img.src = iconSrcFor(app);
+    img.onerror = function () {
+        this.onerror = function () { this.onerror = null; this.src = PLACEHOLDER_ICON; };
+        this.src = 'favicon.ico';
+    };
+    return img;
+}
+
+function normalizeUrl(url) {
+    url = (url || '').trim();
+    if (url === '') return '';
+    if (!/^https?:\/\//i.test(url)) url = 'https://' + url;   // same convenience as bookmarks.html
+    return url;
+}
+
+function urlIsValid(url) {
+    if (!url) return false;
+    try {
+        var p = new URL(url);
+        return (p.protocol === 'http:' || p.protocol === 'https:') && !!p.hostname;
+    } catch (e) { return false; }
+}
+
+function parseTags(raw) {
+    var out = [];
+    (raw || '').split(',').forEach(function (t) {
+        t = t.trim();
+        if (t !== '') out.push(t);
+    });
+    return out.slice(0, 3);   // same limit as bookmarks.html
+}
+
+function makeId(apps) {
+    var id = String(Date.now());
+    var exists = apps.some(function (a) { return a && String(a.id) === id; });
+    while (exists) {
+        id += String(Math.floor(Math.random() * 90) + 10);
+        exists = apps.some(function (a) { return a && String(a.id) === id; });
+    }
+    return id;
+}
+
+/* ==================== icon auto-detection ====================
+   Mirrors admin.php / bookmarks.html: probe the site's own
+   /favicon.ico, /favicon.png, /logo.png, /icon.png first, then
+   fall back to Google's favicon service. Runs client-side with
+   Image() probes so it works from a plain offline HTML file. */
+
+function probeImage(url, timeoutMs) {
+    return new Promise(function (resolve) {
+        var img = new Image();
+        var settled = false;
+        var timer = setTimeout(function () {
+            if (!settled) { settled = true; img.src = ''; resolve(false); }
+        }, timeoutMs || 6000);
+        img.onload = function () {
+            if (!settled) { settled = true; clearTimeout(timer); resolve(img.naturalWidth > 0); }
+        };
+        img.onerror = function () {
+            if (!settled) { settled = true; clearTimeout(timer); resolve(false); }
+        };
+        img.src = url;
+    });
+}
+
+function detectFavicon(url) {
+    var origin = '';
+    try { origin = new URL(url).origin; } catch (e) { origin = ''; }
+    var candidates = ['/favicon.ico', '/favicon.png', '/logo.png', '/icon.png'];
+    var i = 0;
+    function next() {
+        if (!origin || i >= candidates.length) return Promise.resolve(googleS2(url));
+        var candidate = origin + candidates[i++];
+        return probeImage(candidate).then(function (ok) {
+            return ok ? Promise.resolve(candidate) : next();
+        });
+    }
+    return next();
+}
+
+/* ==================== open / load ==================== */
+
+function loadJsonText(text, sourceName, handle) {
+    var data;
+    try {
+        data = JSON.parse(text);
+    } catch (e) {
+        toast('Not valid JSON: ' + e.message, 'error');
+        return false;
+    }
+    if (!Array.isArray(data)) {
+        toast('apps.json must be an array of app objects.', 'error');
+        return false;
+    }
+    state.apps = data.filter(function (a) { return a && typeof a === 'object'; })
+                     .map(function (a) { return Object.assign({}, a); });
+    state.fileName = sourceName || 'apps.json';
+    state.handle = handle || null;
+    state.originalText = text;
+    state.dirty = false;
+    updateChrome();
+    render();
+    toast('Loaded ' + state.apps.length + ' apps from ' + state.fileName + (handle ? '' : ' (download mode)'), 'info');
+    return true;
+}
+
+function openWithHandle() {
+    window.showOpenFilePicker({
+        types: [{ description: 'apps.json', accept: { 'application/json': ['.json'] } }],
+        multiple: false
+    }).then(function (handles) {
+        var handle = handles[0];
+        return handle.getFile().then(function (file) {
+            return file.text().then(function (text) {
+                loadJsonText(text, file.name, handle);
+            });
+        });
+    }).catch(function (err) {
+        if (err && err.name === 'AbortError') return;
+        toast('Could not open the file: ' + err.message, 'error');
+    });
+}
+
+function openViaInput() {
+    $('fileInput').value = '';
+    $('fileInput').click();
+}
+
+function readFileInput(file) {
+    if (!file) return;
+    var reader = new FileReader();
+    reader.onload = function () {
+        loadJsonText(String(reader.result), file.name, null);
+    };
+    reader.onerror = function () {
+        toast('Could not read the file.', 'error');
+    };
+    reader.readAsText(file);
+}
+
+/* ==================== save / backup ==================== */
+
+function serialize() {
+    return JSON.stringify(state.apps, null, 2) + '\n';
+}
+
+function markDirty() {
+    if (!state.dirty) {
+        state.dirty = true;
+        updateChrome();
+    }
+}
+
+function ensurePermission(handle) {
+    if (!handle.queryPermission) return Promise.resolve(true);
+    return handle.queryPermission({ mode: 'readwrite' }).then(function (status) {
+        if (status === 'granted') return true;
+        return handle.requestPermission({ mode: 'readwrite' }).then(function (s) { return s === 'granted'; });
+    });
+}
+
+function save() {
+    if (!state.apps.length && state.originalText === '') return;
+
+    var text = serialize();
+
+    if (state.handle) {
+        ensurePermission(state.handle).then(function (ok) {
+            if (!ok) { toast('Permission to write the file was denied.', 'error'); return; }
+            return state.handle.createWritable().then(function (w) {
+                return w.write(text).then(function () { return w.close(); });
+            }).then(function () {
+                state.dirty = false;
+                updateChrome();
+                toast('Saved to ' + state.fileName + ' (written directly to disk).', 'info');
+            });
+        }).catch(function (err) {
+            toast('Could not save: ' + err.message, 'error');
+        });
+        return;
+    }
+
+    // fallback: download the file
+    downloadText(text, state.fileName || 'apps.json', 'application/json');
+    state.dirty = false;
+    updateChrome();
+    toast('apps.json downloaded - replace the old file with it.', 'info');
+}
+
+function backup() {
+    if (state.originalText === '') return;
+    var base = (state.fileName || 'apps.json').replace(/\.json$/i, '');
+    downloadText(state.originalText, base + '.bak', 'application/json');
+    toast('Backup downloaded (' + base + '.bak).', 'info');
+}
+
+function downloadText(text, name, mime) {
+    var blob = new Blob([text], { type: (mime || 'application/json') + ';charset=utf-8' });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement('a');
+    a.href = url;
+    a.download = name;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(function () { URL.revokeObjectURL(url); }, 4000);
+}
+
+/* ==================== chrome (header / toolbar state) ==================== */
+
+function updateChrome() {
+    var loaded = state.apps.length > 0 || state.originalText !== '';
+    $('toolbar').style.display = loaded ? 'flex' : 'none';
+    $('emptyState').style.display = loaded ? 'none' : 'block';
+    $('listWrap').style.display = loaded ? 'block' : 'none';
+    $('saveBtn').disabled = !loaded;
+    $('backupBtn').disabled = !loaded;
+    $('saveDot').className = 'dot' + (state.dirty ? ' show' : '');
+    $('fileDirty').className = 'dirty-dot' + (state.dirty ? ' show' : '');
+    $('fileName').textContent = state.fileName || '';
+    $('fileChip').title = state.handle
+        ? state.fileName + ' - Save writes directly to this file'
+        : (state.fileName + ' - Save downloads a replacement file');
+    $('saveLabel').textContent = state.handle ? 'Save to file' : 'Save';
+    updateCount();
+}
+
+function updateCount() {
+    var visible = document.querySelectorAll('.row:not(.hidden)').length;
+    var total = state.apps.length;
+    $('countText').textContent = total === 0
+        ? 'empty file'
+        : (visible === total ? total + ' apps' : visible + ' of ' + total + ' apps');
+}
+
+/* ==================== list rendering ==================== */
+
+function render() {
+    var rows = $('rows');
+    rows.textContent = '';
+    state.apps.forEach(function (app, index) {
+        rows.appendChild(buildRow(app, index));
+    });
+    applyFilter();
+    updateCount();
+}
+
+function buildRow(app, index) {
+    var row = document.createElement('div');
+    row.className = 'row';
+    row.dataset.index = String(index);
+
+    var name = app.name ? String(app.name) : '(unnamed)';
+    var url = app.url ? String(app.url) : '';
+    var tags = Array.isArray(app.tags) ? app.tags : [];
+    var search = (name + ' ' + url + ' ' + tags.join(' ')).toLowerCase();
+    row.dataset.search = search;
+
+    row.appendChild(makeIconImg(app));
+
+    var main = document.createElement('div');
+    main.className = 'row-main';
+
+    var nameEl = document.createElement('div');
+    nameEl.className = 'row-name';
+    nameEl.textContent = name;
+    main.appendChild(nameEl);
+
+    if (url) {
+        var urlEl = document.createElement('a');
+        urlEl.className = 'row-url';
+        urlEl.href = url;
+        urlEl.target = '_blank';
+        urlEl.rel = 'noopener noreferrer';
+        urlEl.textContent = url;
+        main.appendChild(urlEl);
+    }
+
+    if (tags.length) {
+        var tagWrap = document.createElement('div');
+        tagWrap.className = 'row-tags';
+        tags.forEach(function (t) {
+            var chip = document.createElement('span');
+            chip.className = 'chip';
+            chip.textContent = String(t);
+            tagWrap.appendChild(chip);
+        });
+        main.appendChild(tagWrap);
+    }
+    row.appendChild(main);
+
+    var actions = document.createElement('div');
+    actions.className = 'row-actions';
+
+    var editBtn = document.createElement('button');
+    editBtn.className = 'icon-btn';
+    editBtn.title = 'Edit';
+    editBtn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>';
+    editBtn.addEventListener('click', function () { openForm(index); });
+    actions.appendChild(editBtn);
+
+    var delBtn = document.createElement('button');
+    delBtn.className = 'icon-btn del';
+    delBtn.title = 'Delete';
+    delBtn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M8 6V4a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v2M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/></svg>';
+    delBtn.addEventListener('click', function () { askDelete(index); });
+    actions.appendChild(delBtn);
+
+    row.appendChild(actions);
+    return row;
+}
+
+/* ==================== filter ==================== */
+
+function applyFilter() {
+    var q = $('filterInput').value.toLowerCase().trim();
+    var anyVisible = false;
+    document.querySelectorAll('.row').forEach(function (row) {
+        var show = q === '' || (row.dataset.search || '').indexOf(q) !== -1;
+        row.classList.toggle('hidden', !show);
+        if (show) anyVisible = true;
+    });
+    $('noResults').style.display = (state.apps.length > 0 && !anyVisible) ? 'block' : 'none';
+    updateCount();
+}
+
+/* ==================== add / edit form ==================== */
+
+function openForm(index) {
+    state.editingIndex = (typeof index === 'number') ? index : -1;
+    var editing = state.editingIndex >= 0;
+    var app = editing ? state.apps[state.editingIndex] : {};
+
+    $('formTitle').textContent = editing ? 'Edit app' : 'Add app';
+    $('formSaveLabel').textContent = editing ? 'Save changes' : 'Add app';
+    $('formDeleteBtn').style.display = editing ? 'inline-flex' : 'none';
+    $('formError').className = 'form-error';
+
+    $('fName').value = app.name ? String(app.name) : '';
+    $('fUrl').value = app.url ? String(app.url) : '';
+    $('fDescription').value = app.description ? String(app.description) : '';
+    $('fTags').value = Array.isArray(app.tags) ? app.tags.join(', ') : '';
+    $('fFavicon').value = app.favicon ? String(app.favicon) : '';
+    refreshFormPreview();
+
+    $('formModal').classList.add('open');
+    setTimeout(function () { $('fName').focus(); }, 60);
+}
+
+function closeForm() {
+    $('formModal').classList.remove('open');
+    state.editingIndex = -1;
+}
+
+function formError(msg) {
+    var el = $('formError');
+    el.textContent = msg;
+    el.className = 'form-error show';
+}
+
+function refreshFormPreview() {
+    var img = $('fIconPreview');
+    var v = $('fFavicon').value.trim();
+    img.onerror = function () {
+        this.onerror = function () { this.onerror = null; this.src = PLACEHOLDER_ICON; };
+        this.src = 'favicon.ico';
+    };
+    img.src = v || iconSrcFor({ url: $('fUrl').value });
+}
+
+function submitForm() {
+    var editing = state.editingIndex >= 0;
+    var name = $('fName').value.trim();
+    var url = normalizeUrl($('fUrl').value);
+    var description = $('fDescription').value.trim();
+    var tags = parseTags($('fTags').value);
+    var favicon = $('fFavicon').value.trim();
+
+    if (name === '') { formError('Name is required.'); return; }
+    if (!urlIsValid(url)) { formError('A valid http(s) URL is required.'); return; }
+
+    // empty icon field -> Google's favicon service for the domain (bookmarks.html behaviour)
+    if (favicon === '') favicon = googleS2(url);
+
+    if (editing) {
+        // update known fields, keep any extra keys and their order
+        var app = state.apps[state.editingIndex];
+        app.name = name;
+        app.url = url;
+        app.description = description;
+        app.tags = tags;
+        app.favicon = favicon;
+    } else {
+        // key order matches the entries already in apps.json
+        state.apps.push({
+            id: makeId(state.apps),
+            name: name,
+            url: url,
+            description: description,
+            tags: tags,
+            favicon: favicon
+        });
+    }
+
+    markDirty();
+    closeForm();
+    render();
+    toast(editing ? 'Updated: ' + name : 'Added: ' + name + ' (remember to Save)');
+}
+
+function askDelete(index) {
+    var app = state.apps[index];
+    if (!app) return;
+    $('confirmText').textContent = 'Remove "' + (app.name || 'unnamed app') + '" from apps.json? This takes effect when you Save.';
+    $('confirmModal').classList.add('open');
+    $('confirmYesBtn').onclick = function () {
+        state.apps.splice(index, 1);
+        markDirty();
+        $('confirmModal').classList.remove('open');
+        render();
+        toast('Deleted: ' + (app.name || 'unnamed app') + ' (remember to Save)', 'info');
+    };
+}
+
+/* ==================== drag & drop ==================== */
+
+var dragDepth = 0;
+
+function hasFiles(e) {
+    var dt = e.dataTransfer;
+    return dt && Array.prototype.indexOf.call(dt.types || [], 'Files') !== -1;
+}
+
+document.addEventListener('dragenter', function (e) {
+    if (!hasFiles(e)) return;
+    e.preventDefault();
+    dragDepth++;
+    $('dropOverlay').classList.add('show');
+});
+document.addEventListener('dragover', function (e) {
+    if (!hasFiles(e)) return;
+    e.preventDefault();
+});
+document.addEventListener('dragleave', function (e) {
+    if (!hasFiles(e)) return;
+    dragDepth = Math.max(0, dragDepth - 1);
+    if (dragDepth === 0) $('dropOverlay').classList.remove('show');
+});
+document.addEventListener('drop', function (e) {
+    if (!hasFiles(e)) return;
+    e.preventDefault();
+    dragDepth = 0;
+    $('dropOverlay').classList.remove('show');
+    var file = e.dataTransfer.files && e.dataTransfer.files[0];
+    readFileInput(file);
+});
+
+/* ==================== theme ==================== */
+
+function applyTheme(theme) {
+    document.documentElement.classList.toggle('dark', theme === 'dark');
+    try { localStorage.setItem('theme', theme); } catch (e) {}
+}
+
+/* ==================== wiring ==================== */
+
+$('themeBtn').addEventListener('click', function () {
+    applyTheme(document.documentElement.classList.contains('dark') ? 'light' : 'dark');
+});
+
+$('openBtn').addEventListener('click', function () {
+    if (supportsFsApi) { openWithHandle(); } else { openViaInput(); }
+});
+$('emptyOpenBtn').addEventListener('click', function () {
+    if (supportsFsApi) { openWithHandle(); } else { openViaInput(); }
+});
+$('emptyPasteBtn').addEventListener('click', function () {
+    $('pasteError').className = 'form-error';
+    $('pasteArea').value = '';
+    $('pasteModal').classList.add('open');
+    setTimeout(function () { $('pasteArea').focus(); }, 60);
+});
+$('fileInput').addEventListener('change', function () {
+    readFileInput(this.files && this.files[0]);
+});
+
+$('saveBtn').addEventListener('click', save);
+$('backupBtn').addEventListener('click', backup);
+$('addBtn').addEventListener('click', function () { openForm(-1); });
+
+$('filterInput').addEventListener('input', applyFilter);
+
+$('formSaveBtn').addEventListener('click', submitForm);
+$('formCancelBtn').addEventListener('click', closeForm);
+$('formDeleteBtn').addEventListener('click', function () {
+    var idx = state.editingIndex;
+    closeForm();
+    if (idx >= 0) askDelete(idx);
+});
+$('fFavicon').addEventListener('input', refreshFormPreview);
+$('fUrl').addEventListener('change', refreshFormPreview);
+
+$('detectBtn').addEventListener('click', function () {
+    var url = normalizeUrl($('fUrl').value);
+    if (!urlIsValid(url)) { formError('Enter a valid URL first, then detect the icon.'); return; }
+    var btn = this;
+    btn.disabled = true;
+    toast('Detecting icon for ' + url.replace(/^https?:\/\//, '') + ' ...', 'info');
+    detectFavicon(url).then(function (found) {
+        btn.disabled = false;
+        if (found) {
+            $('fFavicon').value = found;
+            refreshFormPreview();
+            toast('Icon found: ' + found, 'info');
+        } else {
+            toast('No icon found for that URL.', 'error');
+        }
+    });
+});
+
+$('confirmNoBtn').addEventListener('click', function () {
+    $('confirmModal').classList.remove('open');
+});
+$('pasteLoadBtn').addEventListener('click', function () {
+    var text = $('pasteArea').value.trim();
+    if (!text) { $('pasteError').textContent = 'Paste the JSON content first.'; $('pasteError').className = 'form-error show'; return; }
+    if (loadJsonText(text, 'pasted.json', null)) {
+        $('pasteModal').classList.remove('open');
+    } else {
+        $('pasteError').textContent = 'The pasted text is not a valid apps.json (expected an array).';
+        $('pasteError').className = 'form-error show';
+    }
+});
+$('pasteCancelBtn').addEventListener('click', function () {
+    $('pasteModal').classList.remove('open');
+});
+
+/* close modals via backdrop click or Escape */
+document.querySelectorAll('.modal-backdrop').forEach(function (backdrop) {
+    backdrop.addEventListener('mousedown', function (e) {
+        if (e.target === backdrop) backdrop.classList.remove('open');
+    });
+});
+document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') {
+        document.querySelectorAll('.modal-backdrop.open').forEach(function (m) { m.classList.remove('open'); });
+    }
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 's') {
+        e.preventDefault();
+        if (!$('saveBtn').disabled) save();
+    }
+});
+
+/* warn before leaving with unsaved changes */
+window.addEventListener('beforeunload', function (e) {
+    if (state.dirty) {
+        e.preventDefault();
+        e.returnValue = 'You have unsaved changes in apps.json.';
+        return e.returnValue;
+    }
+});
+
+/* init: reuse the site's stored theme (same key as index.html) */
+(function init() {
+    var theme = 'light';
+    try {
+        theme = localStorage.getItem('theme') ||
+                (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    } catch (e) {}
+    applyTheme(theme);
+    $('brandLogo').onerror = function () { this.style.display = 'none'; };
+    if (!supportsFsApi) {
+        var note = document.createElement('div');
+        note.style.cssText = 'max-width:980px;margin:0 auto;padding:10px 16px 0;font-size:12.5px;color:var(--muted)';
+        note.textContent = 'Your browser does not support direct file writing, so Save will download apps.json (copy it back over the old file). Use Chrome or Edge to save in place.';
+        document.querySelector('main').before(note);
+    }
+})();
+</script>
+</body>
+</html>
