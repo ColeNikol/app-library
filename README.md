@@ -53,7 +53,7 @@ This project is released under the MIT License. See [LICENSE](LICENSE) for detai
 
 ## Author
 
-Created by Colen (aka ColeNikol) for [Nonconfirmed](https://nonconfirmed.com).
+Created by [Colen](https://github.com/ColeNikol) aka ColeNikol for [Nonconfirmed](https://nonconfirmed.com).
 
 ## Links
 
