@@ -6,14 +6,32 @@ A curated library of free online tools and web apps: converters, calculators, im
 audio, video, AI and productivity utilities - all in one place, all free to use.
 
 The app list is loaded from apps.json
-(https://nonconfirmed.com/app-library/apps.json) and can be updated
-without touching this file.
+(https://your-website.com/app-library/apps.json) or from html and json files stored locally on a device in a same folder.
+and can be updated without touching this file with the use of Admin.html or directly editing the apps.json.
 
-App Library is FREE TO USE.
+App Library is FREE TO USE under the MIT Licence.
 
-Copying and distribution of this tool is strictly prohibited. Someone eventually spent time to make this. So if you like, share it or put a link to it.
+MIT License
 
-This tool is provided as it is! The creator, his representatives, site owners where this tool resides as well as any subsidiaries and collaborators or any other party will NOT be held responsible for any damage caused by use or misuse of this tool and potential data loss.
+Copyright (c) 2026 ColeN
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
 
 App Library is created by Stojan Nikolovski (aka ColeN, aka ColeNikol or simply just "C") for the NonConfirmed.com
 
@@ -24,7 +42,7 @@ App Library is created by Stojan Nikolovski (aka ColeN, aka ColeNikol or simply 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>App Library - Free Online Tools</title>
+    <title>App Library - Free Online Tools Library of Apps</title>
     <meta name="description" content="App Library is a curated collection of free online tools and web apps: converters, calculators, image, audio and video tools, AI utilities and more. Search by name or filter by tags to find the right tool fast.">
     <meta name="keywords" content="app library, apps library, free online tools, web tools, free web apps, online converters, calculators, AI tools, productivity tools, image tools, audio tools, video tools, utilities, nonconfirmed">
 
@@ -36,7 +54,7 @@ App Library is created by Stojan Nikolovski (aka ColeN, aka ColeNikol or simply 
     <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Apps Library - a bookshelf full of colorful app icons above an open book">
+    <meta property="og:image:alt" content="Apps Library - a bookshelf full of colorful free online apps">
     <meta property="og:url" content="https://nonconfirmed.com/app-library/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="App Library">
@@ -45,7 +63,7 @@ App Library is created by Stojan Nikolovski (aka ColeN, aka ColeNikol or simply 
     <meta name="twitter:title" content="App Library - Free Online Tools">
     <meta name="twitter:description" content="A curated library of free online tools and web apps: converters, calculators, image, audio and video tools, AI utilities and more.">
     <meta name="twitter:image" content="https://nonconfirmed.com/app-library/og-image.jpg">
-    <meta name="twitter:image:alt" content="Apps Library - a bookshelf full of colorful app icons above an open book">
+    <meta name="twitter:image:alt" content="Apps Library - a bookshelf full of colorful free online apps">
 
     <link rel="canonical" href="https://nonconfirmed.com/app-library/">
 
@@ -58,15 +76,6 @@ App Library is created by Stojan Nikolovski (aka ColeN, aka ColeNikol or simply 
     <meta name="theme-color" content="#1e293b">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <script src="https://cdn.tailwindcss.com"></script>
-
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-JD7B9Z5SL7"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'G-JD7B9Z5SL7');
-    </script>
 
     <script>
         tailwind.config = {
