@@ -1,2241 +1,1872 @@
 [
-  {
-    "id": "1",
-    "name": "NonConfirmed Apps",
-    "url": "https://nonconfirmed.com/app/",
-    "description": "Collection of useful web apps",
-    "tags": [
-      "apps",
-      "tools"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=nonconfirmed.com&sz=64"
-  },
-  {
-    "id": "2",
-    "name": "GitHub",
-    "url": "https://github.com",
-    "description": "Where the world builds software",
-    "tags": [
-      "development",
-      "coding"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=github.com&sz=64"
-  },
-  {
-    "id": "3",
-    "name": "Tailwind CSS",
-    "url": "https://tailwindcss.com",
-    "description": "A utility-first CSS framework",
-    "tags": [
-      "css",
-      "design"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=tailwindcss.com&sz=64"
-  },
-  {
-    "id": "1756670137982",
-    "name": "Apps on Steroids",
-    "url": "https://nonconfirmed.com/app",
-    "description": "Free apps as alternatives for expensive SaaS services",
-    "tags": [
-      "apps",
-      "web",
-      "tools"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=nonconfirmed.com&sz=64"
-  },
-  {
-    "id": "1756670283043",
-    "name": "There is an AI for That",
-    "url": "https://theresanaiforthat.com/",
-    "description": "A comprehensive AI directory. All AI tools out there at one place",
-    "tags": [
-      "AI",
-      "productivity",
-      "tools"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=theresanaiforthat.com&sz=64"
-  },
-  {
-    "id": "1756670387153",
-    "name": "TinyWow",
-    "url": "https://tinywow.com/",
-    "description": "Free online tools for everything you can imagine",
-    "tags": [
-      "productivity",
-      "tools",
-      "web"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=tinywow.com&sz=64"
-  },
-  {
-    "id": "1756670689273",
-    "name": "Photopea",
-    "url": "https://www.photopea.com/",
-    "description": "The best free alternative for image editing. Professional grade web app",
-    "tags": [
-      "images",
-      "web",
-      "tools"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=www.photopea.com&sz=64"
-  },
-  {
-    "id": "1769340487176",
-    "name": "Majestic top 1.000.000 websites",
-    "url": "https://majestic.com/reports/majestic-million?s=0",
-    "description": "Top 1.000.000 websites",
-    "tags": [
-      "web"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=majestic.com&sz=64"
-  },
-  {
-    "id": "1770671433632",
-    "name": "Speech to text .co",
-    "url": "https://www.speech-to-text.co/",
-    "description": "Speech to text",
-    "tags": [
-      "audio",
-      "productivity",
-      "text"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=www.speech-to-text.co&sz=64"
-  },
-  {
-    "id": "1770671809045",
-    "name": "Soft reveal",
-    "url": "https://softreveal.mttp.com.vn/app.html",
-    "description": "Blur parts of the image and shows when hover or clicked",
-    "tags": [
-      "images"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=softreveal.mttp.com.vn&sz=64"
-  },
-  {
-    "id": "1770672146940",
-    "name": "HTML components",
-    "url": "https://www.lukedunsmore.com/html-component-library.html",
-    "description": "Reusable HTML components to add to any site",
-    "tags": [
-      "coding",
-      "web"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=www.lukedunsmore.com&sz=64"
-  },
-  {
-    "id": "1770672818724",
-    "name": "Free AI music",
-    "url": "https://freeaimusicgen.online/",
-    "description": "Free AI music generation",
-    "tags": [
-      "music",
-      "audio",
-      "AI"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=freeaimusicgen.online&sz=64"
-  },
-  {
-    "id": "1770757414908",
-    "name": "VoVsoft",
-    "url": "https://vovsoft.com/windows-software/",
-    "description": "Downloadable Windows utilities for various purposes",
-    "tags": [
-      "apps",
-      "tools",
-      "productivity"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=vovsoft.com&sz=64"
-  },
-  {
-    "id": "1770758081364",
-    "name": "fix42",
-    "url": "https://fix42.com/",
-    "description": "Free online tools and converters. 70+ tools inside",
-    "tags": [
-      "tools",
-      "productivity",
-      "apps"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=fix42.com&sz=64"
-  },
-  {
-    "id": "1770759830660",
-    "name": "Music nextaibar",
-    "url": "https://music.nextaibar.com/",
-    "description": "Free music with text and visualization",
-    "tags": [
-      "audio",
-      "music"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=music.nextaibar.com&sz=64"
-  },
-  {
-    "id": "1770760114753",
-    "name": "MS Paint online",
-    "url": "https://mspaint.humanhead.com",
-    "description": "MS Paint but online",
-    "tags": [
-      "images",
-      "tools"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=mspaint.humanhead.com&sz=64"
-  },
-  {
-    "id": "1772314672151",
-    "name": "Tune Journey",
-    "url": "https://tunejourney.com/",
-    "description": "Listen radios all over the world, hover city on a Globe",
-    "tags": [
-      "audio",
-      "music"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=tunejourney.com&sz=64"
-  },
-  {
-    "id": "1772316357910",
-    "name": "AI tools directory Free",
-    "url": "https://nonconfirmed.com/app/ai-tools/",
-    "description": "Directory of Free AI tools by NonConfirmed",
-    "tags": [
-      "AI",
-      "web"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=nonconfirmed.com&sz=64"
-  },
-  {
-    "id": "1772316721089",
-    "name": "World Monitor",
-    "url": "https://world-monitor.com/",
-    "description": "News and event all around the world in realtime",
-    "tags": [
-      "web"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=world-monitor.com&sz=64"
-  },
-  {
-    "id": "1772323998218",
-    "name": "Founder Scan",
-    "url": "https://www.founderscan.dev/",
-    "description": "Check a website for optimizations with AI",
-    "tags": [
-      "web",
-      "SEO",
-      "tools"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=www.founderscan.dev&sz=64"
-  },
-  {
-    "id": "1772960760626",
-    "name": "Variant",
-    "url": "https://variant.com/",
-    "description": "Endless designs for your ideas",
-    "tags": [
-      "web",
-      "AI"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=variant.com&sz=64"
-  },
-  {
-    "id": "1772962118926",
-    "name": "WritePad",
-    "url": "https://writep.ad/",
-    "description": "minimal, distraction-free writing tool to keep you focused on your text",
-    "tags": [
-      "web",
-      "apps",
-      "tools"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=writep.ad&sz=64"
-  },
-  {
-    "id": "1772962277122",
-    "name": "VRSA",
-    "url": "https://vrsa.app/",
-    "description": "Write lyrics, generate music, arrange in a DAW, and manage full albums — all in one place.",
-    "tags": [
-      "music",
-      "AI",
-      "audio"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=vrsa.app&sz=64"
-  },
-  {
-    "id": "1772962465606",
-    "name": "Trend animator",
-    "url": "https://trend-animator.nixbiz.com/",
-    "description": "Create stunning animated charts from your data in seconds",
-    "tags": [
-      "productivity",
-      "tools"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=trend-animator.nixbiz.com&sz=64"
-  },
-  {
-    "id": "1772963312854",
-    "name": "Simple AI Ad maker",
-    "url": "https://www.simp.ad/",
-    "description": "Create ads, add logo and text to images & create ad copies and visuals",
-    "tags": [
-      "images",
-      "design"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=www.simp.ad&sz=64"
-  },
-  {
-    "id": "1772968754438",
-    "name": "What the calculator",
-    "url": "https://www.whatthecalculator.com/",
-    "description": "Calculators for anything",
-    "tags": [
-      "productivity"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=www.whatthecalculator.com&sz=64"
-  },
-  {
-    "id": "1774692911662",
-    "name": "Awesome PWA",
-    "url": "https://github.com/hemanth/awesome-pwa",
-    "description": "Github list of PWA apps and directories",
-    "tags": [
-      "apps",
-      "web",
-      "tools"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=github.com&sz=64"
-  },
-  {
-    "id": "1774701813743",
-    "name": "Forevle",
-    "url": "https://forevle.com/",
-    "description": "Ai game builder from prompts",
-    "tags": [
-      "AI"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=forevle.com&sz=64"
-  },
-  {
-    "id": "1774701913437",
-    "name": "Toolzen",
-    "url": "https://toolzen.ru/",
-    "description": "Sets of online tools for various purposes",
-    "tags": [
-      "tools",
-      "web"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=toolzen.ru&sz=64"
-  },
-  {
-    "id": "1775934939371",
-    "name": "Post Spark",
-    "url": "https://postspark.app/",
-    "description": "Create mock ups for anything",
-    "tags": [
-      "images",
-      "tools",
-      "design"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=postspark.app&sz=64"
-  },
-  {
-    "id": "1775938314413",
-    "name": "Zero Start Up",
-    "url": "https://www.zerostartup.in/launchpad",
-    "description": "A SEO directory for apps and start ups launch",
-    "tags": [
-      "SEO",
-      "web"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=www.zerostartup.in&sz=64"
-  },
-  {
-    "id": "1775940241002",
-    "name": "Flight viz",
-    "url": "https://flight-viz.com/",
-    "description": "Realtime flights worldwide on the globe",
-    "tags": [
-      "web"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=flight-viz.com&sz=64"
-  },
-  {
-    "id": "1775943211392",
-    "name": "Open prompt hub",
-    "url": "https://openprompthub.io/browse",
-    "description": "Hub for prompts you can reuse in yourprojects",
-    "tags": [
-      "AI"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=openprompthub.io&sz=64"
-  },
-  {
-    "id": "1777624544327",
-    "name": "Colir",
-    "url": "https://colir.space/app/",
-    "description": "Gradient maker online",
-    "tags": [
-      "tools",
-      "web"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=colir.space&sz=64"
-  },
-  {
-    "id": "1777626033038",
-    "name": "Bitgrain",
-    "url": "https://bitgrain.diptanshumahish.in/",
-    "description": "Turn images into grain images",
-    "tags": [
-      "images",
-      "image editing"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=bitgrain.diptanshumahish.in&sz=64"
-  },
-  {
-    "id": "1777626530657",
-    "name": "Transmit Flow",
-    "url": "https://transmitflow.vercel.app/",
-    "description": "File transfer",
-    "tags": [
-      "files"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=transmitflow.vercel.app&sz=64"
-  },
-  {
-    "id": "1777626814252",
-    "name": "Any Drop",
-    "url": "https://anydrop.org/",
-    "description": "Share files, chat and more on a local network",
-    "tags": [
-      "tools",
-      "files"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=anydrop.org&sz=64"
-  },
-  {
-    "id": "1777627137966",
-    "name": "Quick Flo",
-    "url": "https://quickflo.app/free-tools",
-    "description": "some Free online tools",
-    "tags": [
-      "web",
-      "tools",
-      "productivity"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=quickflo.app&sz=64"
-  },
-  {
-    "id": "1777666280417",
-    "name": "Search ProductHunt",
-    "url": "https://www.producthunt.com/?ref=producthunt&_gl=1*1uu4grm*_ga*ODUwOTk4NDk5LjE3NjMzMjExMzc.*_ga_WZ46833KH9*czE3Nzc2NjYwMTQkbzE1OCRnMSR0MTc3NzY2NjE5MiRqMzkkbDAkaDA.&chat=true",
-    "description": "Search Producthunt with AI help",
-    "tags": [
-      "AI",
-      "apps",
-      "productivity"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=www.producthunt.com&sz=64"
-  },
-  {
-    "id": "1777666798997",
-    "name": "Draw beats",
-    "url": "https://drawbeats.com/",
-    "description": "Audio sequencer",
-    "tags": [
-      "music",
-      "audio"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=drawbeats.com&sz=64"
-  },
-  {
-    "id": "1777669641149",
-    "name": "Chart Generator",
-    "url": "https://embedful.io/chart-generator/",
-    "description": "Free chart generator",
-    "tags": [
-      "productivity",
-      "tools"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=embedful.io&sz=64"
-  },
-  {
-    "id": "1780258487202",
-    "name": "Media drop",
-    "url": "https://www.mediadropapp.com/",
-    "description": "Creativity tools",
-    "tags": [
-      "images",
-      "video",
-      "AI"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=www.mediadropapp.com&sz=64"
-  },
-  {
-    "id": "1780260166989",
-    "name": "Study song",
-    "url": "https://www.studysong.org/",
-    "description": "Songs from text or PDF",
-    "tags": [
-      "music",
-      "AI",
-      "audio"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=www.studysong.org&sz=64"
-  },
-  {
-    "id": "1780260331559",
-    "name": "TrySendIt",
-    "url": "https://trysendit.app/",
-    "description": "Send files to devices and different OS",
-    "tags": [
-      "tools",
-      "productivity"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=trysendit.app&sz=64"
-  },
-  {
-    "id": "1780262080339",
-    "name": "AI OG image",
-    "url": "https://aiogimage.com/",
-    "description": "OG images for FB and X",
-    "tags": [
-      "SEO",
-      "web",
-      "coding"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=aiogimage.com&sz=64"
-  },
-  {
-    "id": "1780262131224",
-    "name": "No Code Jobs",
-    "url": "https://nocodejobs.org/agentic-jobs",
-    "description": "Freelance",
-    "tags": [
-      "freelance"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=nocodejobs.org&sz=64"
-  },
-  {
-    "id": "1780262407535",
-    "name": "Repurpose ai",
-    "url": "https://repurseai.netlify.app/app",
-    "description": "Repurpose content for any social media with AI",
-    "tags": [
-      "SEO",
-      "AI"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=repurseai.netlify.app&sz=64"
-  },
-  {
-    "id": "1780348083813",
-    "name": "Free upscaler",
-    "url": "https://free.upscaler.video/",
-    "description": "Upscale images and videos",
-    "tags": [
-      "images",
-      "video"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=free.upscaler.video&sz=64"
-  },
-  {
-    "id": "1780769836641",
-    "name": "Naviplus background remover",
-    "url": "https://tools.naviplus.io/toolset/images/remove-background",
-    "description": "background remover",
-    "tags": [
-      "images",
-      "image editing"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=tools.naviplus.io&sz=64"
-  },
-  {
-    "id": "1780769968949",
-    "name": "Image share",
-    "url": "https://tools.naviplus.io/toolset/images/upload-image",
-    "description": "Free single image sharing link",
-    "tags": [
-      "images",
-      "files"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=tools.naviplus.io&sz=64"
-  },
-  {
-    "id": "1780770444158",
-    "name": "Arena AI",
-    "url": "https://arena.ai/",
-    "description": "Multi AI chat",
-    "tags": [
-      "AI"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=arena.ai&sz=64"
-  },
-  {
-    "id": "1780770541510",
-    "name": "ConvertGo",
-    "url": "https://convertgo.app/",
-    "description": "Convert units and file formats",
-    "tags": [
-      "apps",
-      "tools",
-      "productivity"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=convertgo.app&sz=64"
-  },
-  {
-    "id": "1780770800727",
-    "name": "Meteor arcade",
-    "url": "https://meteorarcade.com/",
-    "description": "Create and play games",
-    "tags": [
-      "fun",
-      "games"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=meteorarcade.com&sz=64"
-  },
-  {
-    "id": "1780770905951",
-    "name": "PeersServ",
-    "url": "https://peerserv.sbs/",
-    "description": "Privacy online tools",
-    "tags": [
-      "tools",
-      "productivity"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=peerserv.sbs&sz=64"
-  },
-  {
-    "id": "1780771105388",
-    "name": "Flagged",
-    "url": "https://flagged.org.uk/",
-    "description": "Check for GDPR, cookie and other legal policies",
-    "tags": [
-      "web"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=flagged.org.uk&sz=64"
-  },
-  {
-    "id": "1780771441939",
-    "name": "Scrumly",
-    "url": "https://scrumly.tools/en",
-    "description": "Free SCRUM tools no registration",
-    "tags": [
-      "productivity"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=scrumly.tools&sz=64"
-  },
-  {
-    "id": "1780772141855",
-    "name": "AppWizzy",
-    "url": "https://appwizzy.com/",
-    "description": "Create and host AI apps",
-    "tags": [
-      "AI",
-      "web",
-      "apps"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=appwizzy.com&sz=64"
-  },
-  {
-    "id": "1780772433138",
-    "name": "Web3vacancy",
-    "url": "https://web3vacancy.com/",
-    "description": "Freelancing in crypto related fields",
-    "tags": [
-      "crypto",
-      "freelance"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=web3vacancy.com&sz=64"
-  },
-  {
-    "id": "1780772519516",
-    "name": "Talivo",
-    "url": "https://talivo.tech/",
-    "description": "Build website with AI and Google maps",
-    "tags": [
-      "AI",
-      "web",
-      "coding"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=talivo.tech&sz=64"
-  },
-  {
-    "id": "1780772760265",
-    "name": "Paste link Pro",
-    "url": "https://paste-link-pro.vercel.app/",
-    "description": "Share any plain text or code with expiration link",
-    "tags": [
-      "files",
-      "share",
-      "text"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=paste-link-pro.vercel.app&sz=64"
-  },
-  {
-    "id": "1780775725665",
-    "name": "Voila link",
-    "url": "https://www.voilalink.com/",
-    "description": "Link in Bio website",
-    "tags": [
-      "web"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=www.voilalink.com&sz=64"
-  },
-  {
-    "id": "1780775853456",
-    "name": "The AI map",
-    "url": "https://theaimap.app/",
-    "description": "Find right AI for the task",
-    "tags": [
-      "AI",
-      "productivity"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=theaimap.app&sz=64"
-  },
-  {
-    "id": "1780775973407",
-    "name": "Ethlab",
-    "url": "https://ethlab.io/",
-    "description": "ETH crypto",
-    "tags": [
-      "crypto"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=ethlab.io&sz=64"
-  },
-  {
-    "id": "1780776033657",
-    "name": "Musicbox",
-    "url": "https://musicbox.digital/",
-    "description": "Live streaming audio",
-    "tags": [
-      "audio",
-      "music",
-      "web"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=musicbox.digital&sz=64"
-  },
-  {
-    "id": "1780776165331",
-    "name": "WorldCalculator",
-    "url": "https://worldculator.com/",
-    "description": "Calculators for everything",
-    "tags": [
-      "productivity",
-      "tools"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=worldculator.com&sz=64"
-  },
-  {
-    "id": "1780776351990",
-    "name": "Forge spy",
-    "url": "https://www.forgespy.com/scan",
-    "description": "Fake and AI generated content detection",
-    "tags": [
-      "AI",
-      "images",
-      "text"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=www.forgespy.com&sz=64"
-  },
-  {
-    "id": "1780776450956",
-    "name": "Prism my resume builder",
-    "url": "https://prismyourresumebuilder.vercel.app/",
-    "description": "Free CV resume builder",
-    "tags": [
-      "productivity",
-      "apps"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=prismyourresumebuilder.vercel.app&sz=64"
-  },
-  {
-    "id": "1780776578051",
-    "name": "Freetools",
-    "url": "https://freetools.krishnabuilds.in/",
-    "description": "Free tools",
-    "tags": [
-      "tools",
-      "productivity",
-      "apps"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=freetools.krishnabuilds.in&sz=64"
-  },
-  {
-    "id": "1780777667841",
-    "name": "Drop.space",
-    "url": "https://drop.space/space",
-    "description": "File sharing",
-    "tags": [
-      "share",
-      "files"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=drop.space&sz=64"
-  },
-  {
-    "id": "1780777849130",
-    "name": "JSON kit",
-    "url": "https://jsonkit.co/",
-    "description": "JSON tools and converters",
-    "tags": [
-      "files",
-      "coding",
-      "tools"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=jsonkit.co&sz=64"
-  },
-  {
-    "id": "1780778076047",
-    "name": "Random chat",
-    "url": "https://super-app-82b9b.web.app/",
-    "description": "Random p2p chat",
-    "tags": [
-      "chat"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=super-app-82b9b.web.app&sz=64"
-  },
-  {
-    "id": "1780778271077",
-    "name": "Tool launch hub",
-    "url": "https://toollaunchhub.com/",
-    "description": "Free online tools, converters and calculators",
-    "tags": [
-      "apps",
-      "web",
-      "tools"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=toollaunchhub.com&sz=64"
-  },
-  {
-    "id": "1780778514956",
-    "name": "Free document maker",
-    "url": "https://www.freedocumentmaker.com/mp3-to-art-track",
-    "description": "mp3 to mp4 + a lot of other tools",
-    "tags": [
-      "tools",
-      "video",
-      "apps"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=www.freedocumentmaker.com&sz=64"
-  },
-  {
-    "id": "1780778647509",
-    "name": "Helios today",
-    "url": "https://www.helios.today/",
-    "description": "Freelance tools",
-    "tags": [
-      "freelance"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=www.helios.today&sz=64"
-  },
-  {
-    "id": "1780778710281",
-    "name": "Instant font",
-    "url": "https://instantfont.com/",
-    "description": "Preview and use fonts",
-    "tags": [
-      "text",
-      "web"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=instantfont.com&sz=64"
-  },
-  {
-    "id": "1780779249305",
-    "name": "Angeldesk vc",
-    "url": "https://www.angeldesk.vc/",
-    "description": "Start up product launch analysis",
-    "tags": [
-      "productivity",
-      "apps",
-      "business"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=www.angeldesk.vc&sz=64"
-  },
-  {
-    "id": "1780779832244",
-    "name": "App launch forge",
-    "url": "https://app-launch-forge.aiproficient.org/app/#/welcome",
-    "description": "App launch forge",
-    "tags": [
-      "apps",
-      "marketing",
-      "business"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=app-launch-forge.aiproficient.org&sz=64"
-  },
-  {
-    "id": "1780779937635",
-    "name": "Turbo AI images",
-    "url": "https://turbo-ai-images.netlify.app/",
-    "description": "AI image generation",
-    "tags": [
-      "images",
-      "image editing",
-      "AI"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=turbo-ai-images.netlify.app&sz=64"
-  },
-  {
-    "id": "1780780098756",
-    "name": "Clip Drop",
-    "url": "https://clipdrop.co/tools",
-    "description": "Ai image editing tools",
-    "tags": [
-      "AI",
-      "image editing"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=clipdrop.co&sz=64"
-  },
-  {
-    "id": "1780780190730",
-    "name": "Turbo AI",
-    "url": "https://turbo-ai-images.netlify.app/tools",
-    "description": "AI tools for creating images, audio, videos and more",
-    "tags": [
-      "images",
-      "video",
-      "audio"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=turbo-ai-images.netlify.app&sz=64"
-  },
-  {
-    "id": "1780780687989",
-    "name": "PikaSEO",
-    "url": "https://pikaseo.com/free-tools",
-    "description": "SEO tools",
-    "tags": [
-      "SEO",
-      "web"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=pikaseo.com&sz=64"
-  },
-  {
-    "id": "1780781024762",
-    "name": "Token faucet",
-    "url": "https://tokenfaucet.fun/en/",
-    "description": "Text to speech",
-    "tags": [
-      "audio",
-      "text"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=tokenfaucet.fun&sz=64"
-  },
-  {
-    "id": "1780782044159",
-    "name": "GAAT",
-    "url": "https://gaat.me/",
-    "description": "Go Ahead And Tell - Free anonymous messages to an anonymous inbox",
-    "tags": [
-      "chat",
-      "productivity",
-      "web"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=gaat.me&sz=64"
-  },
-  {
-    "id": "1780783199459",
-    "name": "Make ai",
-    "url": "https://makeai.up.railway.app/",
-    "description": "Make games with AI",
-    "tags": [
-      "AI",
-      "fun",
-      "games"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=makeai.up.railway.app&sz=64"
-  },
-  {
-    "id": "1780784593730",
-    "name": "I m bored",
-    "url": "https://www.im-bored.cool/",
-    "description": "When you're bored should check this website",
-    "tags": [
-      "fun"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=www.im-bored.cool&sz=64"
-  },
-  {
-    "id": "1780784704201",
-    "name": "Nastix patterns",
-    "url": "https://nastix-patterns.com/",
-    "description": "Pattern templates and cut plans for clothes",
-    "tags": [
-      "productivity",
-      "business"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=nastix-patterns.com&sz=64"
-  },
-  {
-    "id": "1780785496073",
-    "name": "Zingo tools",
-    "url": "https://www.zingotools.com/",
-    "description": "calculators and converters",
-    "tags": [
-      "productivity",
-      "tools"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=www.zingotools.com&sz=64"
-  },
-  {
-    "id": "1780785651888",
-    "name": "Agentcritiq",
-    "url": "https://agentcritiq.com/",
-    "description": "Reviews on AI",
-    "tags": [
-      "AI"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=agentcritiq.com&sz=64"
-  },
-  {
-    "id": "1780785875977",
-    "name": "Daivenci",
-    "url": "https://daivenci.app/",
-    "description": "Daivenci AI image generator and tools",
-    "tags": [
-      "images",
-      "image editing"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=daivenci.app&sz=64"
-  },
-  {
-    "id": "1780786071907",
-    "name": "AI dash",
-    "url": "https://aidashxp.com/",
-    "description": "A dashboard with AIs reviewed",
-    "tags": [
-      "AI"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=aidashxp.com&sz=64"
-  },
-  {
-    "id": "1780786270274",
-    "name": "EZYimg",
-    "url": "https://www.ezyimg.com/",
-    "description": "Easy image and video editing and effects",
-    "tags": [
-      "video",
-      "images",
-      "image editing"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=www.ezyimg.com&sz=64"
-  },
-  {
-    "id": "1780786403819",
-    "name": "Foldy cards",
-    "url": "https://www.foldycards.com/",
-    "description": "Make foldable card invitations",
-    "tags": [
-      "image editing",
-      "fun"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=www.foldycards.com&sz=64"
-  },
-  {
-    "id": "1780825498671",
-    "name": "Kanini",
-    "url": "https://kanini.top/#tools",
-    "description": "Online tools",
-    "tags": [
-      "apps",
-      "web",
-      "tools"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=kanini.top&sz=64"
-  },
-  {
-    "id": "1780826238527",
-    "name": "I need more views",
-    "url": "https://ineedmoreviews.com/",
-    "description": "View for a View, visit to be visited",
-    "tags": [
-      "SEO",
-      "web"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=ineedmoreviews.com&sz=64"
-  },
-  {
-    "id": "1780828606785",
-    "name": "TalkLink",
-    "url": "https://talklink.space/",
-    "description": "Instant private video chatrooms with invitation link",
-    "tags": [
-      "chat",
-      "video"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=talklink.space&sz=64"
-  },
-  {
-    "id": "1780829293743",
-    "name": "EmailBuilder",
-    "url": "https://emailbuilder.in/",
-    "description": "Build HTML Email templates",
-    "tags": [
-      "web",
-      "SEO"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=emailbuilder.in&sz=64"
-  },
-  {
-    "id": "1780831603028",
-    "name": "Agent filter",
-    "url": "https://agentfilter.com/",
-    "description": "Find and compare AI agents",
-    "tags": [
-      "AI"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=agentfilter.com&sz=64"
-  },
-  {
-    "id": "1781420353019",
-    "name": "Kimi",
-    "url": "https://www.kimi.com/",
-    "description": "AI chat and agents",
-    "tags": [
-      "AI"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=www.kimi.com&sz=64"
-  },
-  {
-    "id": "1781423484952",
-    "name": "GrepCut",
-    "url": "https://studio.grepcut.com/",
-    "description": "Online AI video editor",
-    "tags": [
-      "video"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=studio.grepcut.com&sz=64"
-  },
-  {
-    "id": "1781423961389",
-    "name": "Get Easy tools",
-    "url": "https://geteasetools.com/",
-    "description": "Various online calculators and tools",
-    "tags": [
-      "tools",
-      "productivity"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=geteasetools.com&sz=64"
-  },
-  {
-    "id": "1781424293037",
-    "name": "HR pay calc",
-    "url": "https://hrpaycalc.com/",
-    "description": "HR and pay/salary calculators",
-    "tags": [
-      "productivity"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=hrpaycalc.com&sz=64"
-  },
-  {
-    "id": "1781465509797",
-    "name": "Miro",
-    "url": "https://miro.com/online-whiteboard/",
-    "description": "Free no registration collaborative whiteboard",
-    "tags": [
-      "images",
-      "image editing",
-      "chat"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=miro.com&sz=64"
-  },
-  {
-    "id": "1781465579019",
-    "name": "Pro boards",
-    "url": "https://www.proboards.com/",
-    "description": "Create a free forum",
-    "tags": [
-      "SEO",
-      "web"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=www.proboards.com&sz=64"
-  },
-  {
-    "id": "1781469895486",
-    "name": "lorbit",
-    "url": "https://lorbit.sondersites.com/",
-    "description": "Focus on productivity",
-    "tags": [
-      "productivity"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=lorbit.sondersites.com&sz=64"
-  },
-  {
-    "id": "1781470012543",
-    "name": "Spatial Chat",
-    "url": "https://spatial.chat/",
-    "description": "Virtual rooms and meetings",
-    "tags": [
-      "chat",
-      "web"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=spatial.chat&sz=64"
-  },
-  {
-    "id": "1781470118375",
-    "name": "Video2frame",
-    "url": "https://video2frame.com/",
-    "description": "Extract frames from a video",
-    "tags": [
-      "video",
-      "images"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=video2frame.com&sz=64"
-  },
-  {
-    "id": "1781470751539",
-    "name": "LaunchDB",
-    "url": "https://launchdb.vercel.app/",
-    "description": "Find where to submit your product",
-    "tags": [
-      "SEO",
-      "web"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=launchdb.vercel.app&sz=64"
-  },
-  {
-    "id": "1781470924311",
-    "name": "Text to CAD",
-    "url": "https://textocad.com/",
-    "description": "3D CAD models from a text prompt",
-    "tags": [
-      "3D",
-      "tools",
-      "design"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=textocad.com&sz=64"
-  },
-  {
-    "id": "1781556541369",
-    "name": "Space point dynamics",
-    "url": "https://space.pointdynamics.com/app/",
-    "description": "Space",
-    "tags": [
-      "fun"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=space.pointdynamics.com&sz=64"
-  },
-  {
-    "id": "1781556767581",
-    "name": "Imagica",
-    "url": "https://imagica-image-compressor.vercel.app/",
-    "description": "Image compressor",
-    "tags": [
-      "images",
-      "image editing"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=imagica-image-compressor.vercel.app&sz=64"
-  },
-  {
-    "id": "1781557148115",
-    "name": "Loquora",
-    "url": "https://loquora.space/",
-    "description": "Text 2 speech",
-    "tags": [
-      "audio",
-      "productivity"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=loquora.space&sz=64"
-  },
-  {
-    "id": "1781557238684",
-    "name": "Pipedock",
-    "url": "https://pipedock.io/",
-    "description": "An AI editor",
-    "tags": [
-      "AI",
-      "text"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=pipedock.io&sz=64"
-  },
-  {
-    "id": "1781557348292",
-    "name": "Plainvoices",
-    "url": "https://plainvoices.com/",
-    "description": "Free invoices",
-    "tags": [
-      "business"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=plainvoices.com&sz=64"
-  },
-  {
-    "id": "1781557696480",
-    "name": "Hue craft",
-    "url": "https://huecraft1.netlify.app/",
-    "description": "Webmaster tools",
-    "tags": [
-      "coding",
-      "web",
-      "tools"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=huecraft1.netlify.app&sz=64"
-  },
-  {
-    "id": "1781558335754",
-    "name": "Dropmatico",
-    "url": "https://dropmatico.com/app",
-    "description": "Format images to right sizes for social media",
-    "tags": [
-      "images",
-      "image editing"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=dropmatico.com&sz=64"
-  },
-  {
-    "id": "1781558421284",
-    "name": "Tinfoil pigeons",
-    "url": "https://tinfoilpigeons.com/",
-    "description": "Airplane radar over your location",
-    "tags": [
-      "fun"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=tinfoilpigeons.com&sz=64"
-  },
-  {
-    "id": "1781558813381",
-    "name": "Free TTS",
-    "url": "https://freetts.org/",
-    "description": "Text to speech",
-    "tags": [
-      "audio",
-      "productivity"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=freetts.org&sz=64"
-  },
-  {
-    "id": "1781559316725",
-    "name": "VNTA agency",
-    "url": "https://vnta.agency/tools",
-    "description": "Some web tools you may've missed",
-    "tags": [
-      "web",
-      "SEO"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=vnta.agency&sz=64"
-  },
-  {
-    "id": "1781559524693",
-    "name": "MergeJsonFiles",
-    "url": "https://mergejsonfiles.com/tools/",
-    "description": "All JSON tools on one place",
-    "tags": [
-      "coding",
-      "web",
-      "tools"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=mergejsonfiles.com&sz=64"
-  },
-  {
-    "id": "1782555661277",
-    "name": "Tools palace",
-    "url": "https://toolpalace.online/",
-    "description": "Collection of free online tools",
-    "tags": [
-      "tools",
-      "web",
-      "productivity"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=toolpalace.online&sz=64"
-  },
-  {
-    "id": "1782558913602",
-    "name": "Links in",
-    "url": "https://linksin.cc/",
-    "description": "Disposable short links that disappear after X visits",
-    "tags": [
-      "web",
-      "tools"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=linksin.cc&sz=64"
-  },
-  {
-    "id": "1783419681164",
-    "name": "Exode UI",
-    "url": "https://app.exodeui.com/",
-    "description": "Animation and more, like Canva but better",
-    "tags": [
-      "images",
-      "video",
-      "design"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=app.exodeui.com&sz=64"
-  },
-  {
-    "id": "1783419804010",
-    "name": "Linker page",
-    "url": "https://linker.page/",
-    "description": "Link in BIO",
-    "tags": [
-      "web",
-      "SEO"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=linker.page&sz=64"
-  },
-  {
-    "id": "1783421346741",
-    "name": "Seenly",
-    "url": "https://seenly.tech/",
-    "description": "Like linktree + your video intro",
-    "tags": [
-      "web",
-      "SEO",
-      "freelance"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=seenly.tech&sz=64"
-  },
-  {
-    "id": "1783421436397",
-    "name": "Keep.coffee",
-    "url": "https://www.keep.coffee/",
-    "description": "Fundrising with crypto",
-    "tags": [
-      "crypto",
-      "business",
-      "web"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=www.keep.coffee&sz=64"
-  },
-  {
-    "id": "1783421497339",
-    "name": "launch studio",
-    "url": "https://launch-studio-three.vercel.app/",
-    "description": "Turns ads into various ad formats",
-    "tags": [
-      "marketing",
-      "web",
-      "business"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=launch-studio-three.vercel.app&sz=64"
-  },
-  {
-    "id": "1783421528754",
-    "name": "Clap storm",
-    "url": "https://www.clapstorm.com/",
-    "description": "",
-    "tags": [
-      "SEO",
-      "web"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=www.clapstorm.com&sz=64"
-  },
-  {
-    "id": "1783421610493",
-    "name": "Amico AI",
-    "url": "https://www.amico-ai.com/",
-    "description": "Fun Ai to chat with",
-    "tags": [
-      "AI",
-      "web",
-      "fun"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=www.amico-ai.com&sz=64"
-  },
-  {
-    "id": "1783421775742",
-    "name": "Inka QR",
-    "url": "https://inka-qr.inkapreneur.com/",
-    "description": "QR codes with analytics",
-    "tags": [
-      "productivity",
-      "business"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=inka-qr.inkapreneur.com&sz=64"
-  },
-  {
-    "id": "1783422154038",
-    "name": "Slopdar",
-    "url": "https://slopdar.com/",
-    "description": "Check if a website is build with AI",
-    "tags": [
-      "AI",
-      "web",
-      "SEO"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=slopdar.com&sz=64"
-  },
-  {
-    "id": "1783422527127",
-    "name": "Centr.ee",
-    "url": "https://centr.ee/",
-    "description": "Link in Bio",
-    "tags": [
-      "web",
-      "SEO",
-      "freelance"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=centr.ee&sz=64"
-  },
-  {
-    "id": "1783422589227",
-    "name": "The design AI",
-    "url": "https://www.thedesignai.com/",
-    "description": "Images and videos",
-    "tags": [
-      "AI",
-      "images",
-      "video"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=www.thedesignai.com&sz=64"
-  },
-  {
-    "id": "1783422654985",
-    "name": "Z.AI",
-    "url": "https://chat.z.ai/",
-    "description": "Chinese AI models on one place",
-    "tags": [
-      "AI"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=chat.z.ai&sz=64"
-  },
-  {
-    "id": "1783422753304",
-    "name": "Iconaudit",
-    "url": "https://iconaudit.com/",
-    "description": "LinkdIN profile audit",
-    "tags": [
-      "SEO",
-      "web"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=iconaudit.com&sz=64"
-  },
-  {
-    "id": "1783424708088",
-    "name": "MailFly",
-    "url": "https://mailfly.email/",
-    "description": "Disposable email",
-    "tags": [
-      "web",
-      "tools",
-      "chat"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=mailfly.email&sz=64"
-  },
-  {
-    "id": "1783424895892",
-    "name": "Shediy",
-    "url": "https://shediy.app/",
-    "description": "Cutting plans for woodworking and construction",
-    "tags": [
-      "productivity",
-      "business",
-      "design"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=shediy.app&sz=64"
-  },
-  {
-    "id": "1783424996081",
-    "name": "Clipart free",
-    "url": "https://clipart.free/",
-    "description": "Free clipart",
-    "tags": [
-      "images",
-      "web",
-      "design"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=clipart.free&sz=64"
-  },
-  {
-    "id": "1783425114379",
-    "name": "Social buzz pillars",
-    "url": "https://socialbuzz-pillars.vercel.app/",
-    "description": "Social images and sharing",
-    "tags": [
-      "marketing",
-      "web"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=socialbuzz-pillars.vercel.app&sz=64"
-  },
-  {
-    "id": "1783425187021",
-    "name": "Product tracer",
-    "url": "https://product-tracer.vercel.app/",
-    "description": "Submit and track trending projects",
-    "tags": [
-      "coding",
-      "web",
-      "marketing"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=product-tracer.vercel.app&sz=64"
-  },
-  {
-    "id": "1783425255394",
-    "name": "Resume mig",
-    "url": "https://resume.migmigapp.com/",
-    "description": "No login resume and CV builder",
-    "tags": [
-      "productivity",
-      "business",
-      "freelance"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=resume.migmigapp.com&sz=64"
-  },
-  {
-    "id": "1783425366794",
-    "name": "PDF plastica",
-    "url": "https://garmahis.com/wp-content/uploads/2026/07/pdflastica-English-windows.html",
-    "description": "Sign PDF documents with signature",
-    "tags": [
-      "productivity",
-      "business"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=garmahis.com&sz=64"
-  },
-  {
-    "id": "1783495406362",
-    "name": "Zenoedit",
-    "url": "https://zenoedit.com/",
-    "description": "Remove watermarks from images and videos",
-    "tags": [
-      "video",
-      "images",
-      "image editing"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=zenoedit.com&sz=64"
-  },
-  {
-    "id": "1783495640824",
-    "name": "Dumb question AI",
-    "url": "https://dumbquestion.ai/",
-    "description": "Sarcastic AI",
-    "tags": [
-      "AI",
-      "fun"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=dumbquestion.ai&sz=64"
-  },
-  {
-    "id": "1783495767386",
-    "name": "AI stickers",
-    "url": "https://www.aisticker.pics/",
-    "description": "Generate stickers for Discord, Telegram and social media",
-    "tags": [
-      "images",
-      "image editing"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=www.aisticker.pics&sz=64"
-  },
-  {
-    "id": "1783495849654",
-    "name": "Favor PDF",
-    "url": "https://favorpdf.com/",
-    "description": "Free online PDF tools and converters",
-    "tags": [
-      "productivity",
-      "tools",
-      "files"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=favorpdf.com&sz=64"
-  },
-  {
-    "id": "1783495974745",
-    "name": "Tool reign",
-    "url": "https://toolreign.com/",
-    "description": "Free online productivity tools and converters (280+)",
-    "tags": [
-      "productivity",
-      "tools",
-      "web"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=toolreign.com&sz=64"
-  },
-  {
-    "id": "1783496206180",
-    "name": "Icon City",
-    "url": "https://iconicity.cc/",
-    "description": "Create icons online",
-    "tags": [
-      "images",
-      "image editing"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=iconicity.cc&sz=64"
-  },
-  {
-    "id": "1783496400898",
-    "name": "Zap kit",
-    "url": "https://zapkitt.com/",
-    "description": "Free online productivity and business tools supported by AI",
-    "tags": [
-      "business",
-      "productivity",
-      "tools"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=zapkitt.com&sz=64"
-  },
-  {
-    "id": "1783496837828",
-    "name": "App orbit",
-    "url": "https://www.app-orbit.net/",
-    "description": "Shows app performance, downloads, revenue from one place",
-    "tags": [
-      "coding",
-      "web",
-      "marketing"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=www.app-orbit.net&sz=64"
-  },
-  {
-    "id": "1783497605748",
-    "name": "Zip snapper",
-    "url": "https://zipsnapper.com/",
-    "description": "Convert images into WebP and other image formats",
-    "tags": [
-      "images",
-      "image editing"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=zipsnapper.com&sz=64"
-  },
-  {
-    "id": "1783497741125",
-    "name": "Paper fit",
-    "url": "https://paperfit.app/",
-    "description": "PDF tools",
-    "tags": [
-      "files",
-      "productivity"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=paperfit.app&sz=64"
-  },
-  {
-    "id": "1783498850214",
-    "name": "Stuppeflo",
-    "url": "https://www.struppeflo.com/studio",
-    "description": "Productivity app that let you start and manage projects with mind maps and cards",
-    "tags": [
-      "productivity",
-      "business"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=www.struppeflo.com&sz=64"
-  },
-  {
-    "id": "1783498991325",
-    "name": "Repost grid",
-    "url": "https://repostgrid.com/",
-    "description": "Split images into a grid and save as parts",
-    "tags": [
-      "images",
-      "image editing"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=repostgrid.com&sz=64"
-  },
-  {
-    "id": "1783500421347",
-    "name": "Blyft",
-    "url": "https://blyft.app/",
-    "description": "AI no code builds website, app, landing page, branding, UI/UX, marketing assets (Free to start)",
-    "tags": [
-      "web",
-      "AI",
-      "design"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=blyft.app&sz=64"
-  },
-  {
-    "id": "1783500604031",
-    "name": "Social hub global",
-    "url": "https://socialhubglobal.com/",
-    "description": "Social media where you can monetize your content and get paid in crypto",
-    "tags": [
-      "marketing",
-      "web",
-      "crypto"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=socialhubglobal.com&sz=64"
-  },
-  {
-    "id": "1783500756984",
-    "name": "Code utility kit",
-    "url": "https://www.codeutilitykit.com/",
-    "description": "Online tools for coders",
-    "tags": [
-      "tools",
-      "coding",
-      "web"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=www.codeutilitykit.com&sz=64"
-  },
-  {
-    "id": "1783797824666",
-    "name": "i40pilot",
-    "url": "https://i40pilot.app/",
-    "description": "",
-    "tags": [
-      "AI",
-      "coding"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=i40pilot.app&sz=64"
-  },
-  {
-    "id": "1783798755474",
-    "name": "dividendstacker",
-    "url": "https://dividendstacker.com/",
-    "description": "",
-    "tags": [
-      "business"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=dividendstacker.com&sz=64"
-  },
-  {
-    "id": "1783798871543",
-    "name": "Boltshare",
-    "url": "https://www.boltshare.in/",
-    "description": "file sharing, no login",
-    "tags": [
-      "files",
-      "web",
-      "tools"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=www.boltshare.in&sz=64"
-  },
-  {
-    "id": "1783799115144",
-    "name": "printlykiddo",
-    "url": "https://printlykiddo.com/",
-    "description": "Free printables for kids",
-    "tags": [
-      "fun"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=printlykiddo.com&sz=64"
-  },
-  {
-    "id": "1783799262326",
-    "name": "jamboree.space",
-    "url": "https://jamboree.space/",
-    "description": "Online colaborative synthetisyzer",
-    "tags": [
-      "music",
-      "fun"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=jamboree.space&sz=64"
-  },
-  {
-    "id": "1783800046171",
-    "name": "https://marsdrop",
-    "url": "https://marsdrop.in/",
-    "description": "",
-    "tags": [],
-    "favicon": "https://www.google.com/s2/favicons?domain=marsdrop.in&sz=64"
-  },
-  {
-    "id": "1783800461843",
-    "name": "Convert in seconds",
-    "url": "https://convertinseconds.com/",
-    "description": "File conversion",
-    "tags": [
-      "files",
-      "tools",
-      "productivity"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=convertinseconds.com&sz=64"
-  },
-  {
-    "id": "1783801034419",
-    "name": "Geomagics",
-    "url": "https://www.geomagics.com/",
-    "description": "AI SEO report",
-    "tags": [
-      "SEO",
-      "web",
-      "AI"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=www.geomagics.com&sz=64"
-  },
-  {
-    "id": "1783801553561",
-    "name": "myosin.xyz/hivemind-audit",
-    "url": "https://myosin.xyz/hivemind-audit",
-    "description": "Analyzes website for content and context",
-    "tags": [
-      "web",
-      "SEO",
-      "business"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=myosin.xyz&sz=64"
-  },
-  {
-    "id": "1783803863597",
-    "name": "Lucidvia",
-    "url": "https://www.lucidvia.com/",
-    "description": "Check a website AI SEO readiness",
-    "tags": [
-      "web",
-      "SEO"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=www.lucidvia.com&sz=64"
-  },
-  {
-    "id": "1784066052333",
-    "name": "Z.AI audio",
-    "url": "https://audio.z.ai/",
-    "description": "Text2speech",
-    "tags": [
-      "tools",
-      "productivity",
-      "AI"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=audio.z.ai&sz=64"
-  },
-  {
-    "id": "1784066128177",
-    "name": "SocietySEO Tools",
-    "url": "https://newssocity.com/tools",
-    "description": "SEO tools",
-    "tags": [
-      "SEO",
-      "web",
-      "tools"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=newssocity.com&sz=64"
-  },
-  {
-    "id": "1784069011085",
-    "name": "Inputbenchmark",
-    "url": "https://inputbenchmark.com/",
-    "description": "Benchmark your mouse, keyboard and your skills and memory",
-    "tags": [
-      "fun"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=inputbenchmark.com&sz=64"
-  },
-  {
-    "id": "1784069281730",
-    "name": "Tally counter",
-    "url": "https://needonlinetools.com/tally-counter/",
-    "description": "Crete counters and count stuff",
-    "tags": [
-      "productivity",
-      "fun",
-      "tools"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=needonlinetools.com&sz=64"
-  },
-  {
-    "id": "1784069575734",
-    "name": "Orivon",
-    "url": "https://orivon.so/",
-    "description": "Personality analysis",
-    "tags": [
-      "fun"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=orivon.so&sz=64"
-  },
-  {
-    "id": "1784069961051",
-    "name": "The OG canvas",
-    "url": "https://www.theogcanvas.com/templates",
-    "description": "Create OG images and tags",
-    "tags": [
-      "SEO",
-      "web",
-      "development"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=www.theogcanvas.com&sz=64"
-  },
-  {
-    "id": "1784070185357",
-    "name": "Just vibe",
-    "url": "https://justvibe.com/",
-    "description": "The search engine that answers with apps",
-    "tags": [
-      "web",
-      "apps"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=justvibe.com&sz=64"
-  },
-  {
-    "id": "1784102486699",
-    "name": "Surge OS",
-    "url": "https://www.surgeos.app/",
-    "description": "AI generated articles 3 per week for free",
-    "tags": [
-      "web",
-      "SEO",
-      "text"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=www.surgeos.app&sz=64"
-  },
-  {
-    "id": "1784102568758",
-    "name": "Doxad",
-    "url": "https://www.doxad.cloud/",
-    "description": "File conversion online",
-    "tags": [
-      "files",
-      "tools"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=www.doxad.cloud&sz=64"
-  },
-  {
-    "id": "1784102949471",
-    "name": "sqli.to",
-    "url": "https://sqli.to/",
-    "description": "SQL queries",
-    "tags": [
-      "data",
-      "web"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=sqli.to&sz=64"
-  },
-  {
-    "id": "1784103261254",
-    "name": "Animos",
-    "url": "https://animos.app/editor",
-    "description": "Animations from your images ready for web presentations",
-    "tags": [
-      "animation",
-      "web",
-      "design"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=animos.app&sz=64"
-  },
-  {
-    "id": "1784103329771",
-    "name": "Branda",
-    "url": "https://creative.context.dev/",
-    "description": "Creates ads from any URL that follow your brand",
-    "tags": [
-      "marketing",
-      "design",
-      "images"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=creative.context.dev&sz=64"
-  },
-  {
-    "id": "1784104367770",
-    "name": "The rate forge",
-    "url": "https://www.therateforge.com/#calculator",
-    "description": "Freelance rate calculator",
-    "tags": [
-      "freelance",
-      "business"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=www.therateforge.com&sz=64"
-  },
-  {
-    "id": "1784104925198",
-    "name": "Secure watch online",
-    "url": "https://securewatchonline.com/",
-    "description": "Web security and monitoring for your websites and apps",
-    "tags": [
-      "web",
-      "security",
-      "tools"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=securewatchonline.com&sz=64"
-  },
-  {
-    "id": "1784105774538",
-    "name": "Tax and time",
-    "url": "https://taxandtime.com/",
-    "description": "Taxes, salaries, time tracking. No login",
-    "tags": [
-      "business",
-      "tools"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=taxandtime.com&sz=64"
-  },
-  {
-    "id": "1784106003389",
-    "name": "Pling",
-    "url": "https://pling.banegasn.dev/",
-    "description": "Free video meeting P2P chat rooms",
-    "tags": [
-      "chat",
-      "web"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=pling.banegasn.dev&sz=64"
-  },
-  {
-    "id": "1784106075413",
-    "name": "All tools hub",
-    "url": "https://www.alltoolhub.tech/",
-    "description": "Free online tools",
-    "tags": [
-      "web",
-      "tools",
-      "productivity"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=www.alltoolhub.tech&sz=64"
-  },
-  {
-    "id": "1784106705055",
-    "name": "Danab",
-    "url": "https://www.danab.app/",
-    "description": "More or less like https://nonconfirmed.com/miniproductivity",
-    "tags": [
-      "freelance",
-      "business",
-      "productivity"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=www.danab.app&sz=64"
-  },
-  {
-    "id": "1784106986710",
-    "name": "Weak point",
-    "url": "https://weakpoint.ai/map",
-    "description": "Find weak point and problems to solve in any industry",
-    "tags": [
-      "business",
-      "AI"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=weakpoint.ai&sz=64"
-  },
-  {
-    "id": "1784107103793",
-    "name": "Facy AI",
-    "url": "https://facy.ai/",
-    "description": "Genereus free image and video generation and effects",
-    "tags": [
-      "images",
-      "image editing",
-      "video"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=facy.ai&sz=64"
-  },
-  {
-    "id": "1784190297988",
-    "name": "Emkei",
-    "url": "https://emkei.cz",
-    "description": "Free online fake mailer with attachments, encryption,\nHTML editor and advanced settings",
-    "tags": [
-      "chat",
-      "productivity",
-      "security"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=emkei.cz&sz=64"
-  },
-  {
-    "id": "1784971908209",
-    "name": "Word in web",
-    "url": "https://word-in-web.com/",
-    "description": "Online word with DOCX export",
-    "tags": [
-      "text",
-      "productivity",
-      "web"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=word-in-web.com&sz=64"
-  },
-  {
-    "id": "1794735644844ois2y",
-    "name": "Play with JSON",
-    "url": "https://playwithjson.com/tools",
-    "description": "JSON tools",
-    "tags": [
-      "code",
-      "development"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=playwithjson.com&sz=64"
-  },
-  {
-    "id": "1794735967866ym2mu",
-    "name": "ToolAzura Pro",
-    "url": "https://toolzaura.pro/",
-    "description": "Online tools for anything",
-    "tags": [
-      "web",
-      "tools",
-      "utilities"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=toolzaura.pro&sz=64"
-  },
-  {
-    "id": "1794737445148hxocc",
-    "name": "All QR",
-    "url": "https://allqr.co/",
-    "description": "QR codes with images and descriptions",
-    "tags": [
-      "web",
-      "tools"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=allqr.co&sz=64"
-  },
-  {
-    "id": "1794764822569a83iy",
-    "name": "Hits studio",
-    "url": "https://hitstudio.org/",
-    "description": "Some audio tools and beats",
-    "tags": [
-      "audio",
-      "productivity"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=hitstudio.org&sz=64"
-  },
-  {
-    "id": "1794764922710y6qm8",
-    "name": "Code Quest",
-    "url": "https://codequest.work/generator/animation-gallery/en/",
-    "description": "CSS animations generator",
-    "tags": [
-      "web",
-      "tools",
-      "design"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=codequest.work&sz=64"
-  },
-  {
-    "id": "17947649899568sl3q",
-    "name": "Scan mint site",
-    "url": "https://scanmintsite.space/",
-    "description": "No expiry customized QR codes",
-    "tags": [
-      "tools",
-      "productivity"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=scanmintsite.space&sz=64"
-  },
-  {
-    "id": "1794765071455rq1jl",
-    "name": "Stegano graphics",
-    "url": "https://stegano.graphics/",
-    "description": "Hide a text into an image",
-    "tags": [
-      "tools",
-      "productivity",
-      "security"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=stegano.graphics&sz=64"
-  },
-  {
-    "id": "1794765243965mdnm9",
-    "name": "What the internet loves",
-    "url": "https://whattheinternetloves.elsewherelab.space/",
-    "description": "Check what is trending on the web",
-    "tags": [
-      "web",
-      "SEO",
-      "tools"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=whattheinternetloves.elsewherelab.space&sz=64"
-  },
-  {
-    "id": "1795380978867jbqci",
-    "name": "Featervid",
-    "url": "https://feathervid.com/tools/trim-video",
-    "description": "Video tools online",
-    "tags": [
-      "video",
-      "tools"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=feathervid.com&sz=64"
-  },
-  {
-    "id": "1795813033149u72qd",
-    "name": "Letter Blaze",
-    "url": "https://letterblaze.com/studio",
-    "description": "Animated text effects",
-    "tags": [
-      "images",
-      "image editing",
-      "video"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=letterblaze.com&sz=64"
-  },
-  {
-    "id": "1795985784157p4m8l",
-    "name": "Sprite Fusion",
-    "url": "https://www.spritefusion.com/",
-    "description": "GIFs and sprites + animated GIFs automation",
-    "tags": [
-      "images",
-      "video",
-      "animation"
-    ],
-    "favicon": "https://www.google.com/s2/favicons?domain=www.spritefusion.com&sz=64"
-  }
+    {
+        "id": "1",
+        "name": "NonConfirmed Apps",
+        "url": "https://nonconfirmed.com/app/",
+        "description": "Collection of useful web apps",
+        "tags": [
+            "apps",
+            "tools"
+        ],
+        "favicon": "https://nonconfirmed.com/app/favicon.ico"
+    },
+    {
+        "id": "2",
+        "name": "GitHub",
+        "url": "https://github.com",
+        "description": "Where the world builds software",
+        "tags": [
+            "development",
+            "coding"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=github.com&sz=64"
+    },
+    {
+        "id": "1756670137982",
+        "name": "Apps on Steroids",
+        "url": "https://nonconfirmed.com/app/",
+        "description": "Free apps as alternatives for expensive SaaS services",
+        "tags": [
+            "apps",
+            "web",
+            "tools"
+        ],
+        "favicon": "https://nonconfirmed.com/app/favicon.ico"
+    },
+    {
+        "id": "1756670283043",
+        "name": "There is an AI for That",
+        "url": "https://theresanaiforthat.com/",
+        "description": "A comprehensive AI directory. All AI tools out there at one place",
+        "tags": [
+            "AI",
+            "productivity",
+            "tools"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=theresanaiforthat.com&sz=64"
+    },
+    {
+        "id": "1756670387153",
+        "name": "TinyWow",
+        "url": "https://tinywow.com/",
+        "description": "Free online tools for everything you can imagine",
+        "tags": [
+            "productivity",
+            "tools",
+            "web"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=tinywow.com&sz=64"
+    },
+    {
+        "id": "1756670689273",
+        "name": "Photopea",
+        "url": "https://www.photopea.com/",
+        "description": "The best free alternative for image editing. Professional grade web app",
+        "tags": [
+            "images",
+            "web",
+            "tools"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=www.photopea.com&sz=64"
+    },
+    {
+        "id": "1769340487176",
+        "name": "Majestic top 1.000.000 websites",
+        "url": "https://majestic.com/reports/majestic-million?s=0",
+        "description": "Top 1.000.000 websites",
+        "tags": [
+            "web",
+            "seo"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=majestic.com&sz=64"
+    },
+    {
+        "id": "1770671433632",
+        "name": "Speech to text .co",
+        "url": "https://www.speech-to-text.co/",
+        "description": "Speech to text",
+        "tags": [
+            "audio",
+            "productivity",
+            "text"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=www.speech-to-text.co&sz=64"
+    },
+    {
+        "id": "1770672146940",
+        "name": "HTML components",
+        "url": "https://www.lukedunsmore.com/html-component-library.html",
+        "description": "Reusable HTML components to add to any site",
+        "tags": [
+            "coding",
+            "web"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=www.lukedunsmore.com&sz=64"
+    },
+    {
+        "id": "1770757414908",
+        "name": "VoVsoft",
+        "url": "https://vovsoft.com/windows-software/",
+        "description": "Downloadable Windows utilities for various purposes",
+        "tags": [
+            "apps",
+            "tools",
+            "productivity"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=vovsoft.com&sz=64"
+    },
+    {
+        "id": "1770758081364",
+        "name": "fix42",
+        "url": "https://fix42.com/",
+        "description": "Free online tools and converters. 70+ tools inside",
+        "tags": [
+            "tools",
+            "productivity",
+            "apps"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=fix42.com&sz=64"
+    },
+    {
+        "id": "1772314672151",
+        "name": "Tune Journey",
+        "url": "https://tunejourney.com/",
+        "description": "Listen radios all over the world, hover city on a Globe",
+        "tags": [
+            "audio",
+            "music"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=tunejourney.com&sz=64"
+    },
+    {
+        "id": "1772316357910",
+        "name": "AI tools directory Free",
+        "url": "https://nonconfirmed.com/app/ai-tools/",
+        "description": "Directory of Free AI tools by NonConfirmed",
+        "tags": [
+            "AI",
+            "web"
+        ],
+        "favicon": "https://nonconfirmed.com/app/ai-tools/ai-favicon.png"
+    },
+    {
+        "id": "1772316721089",
+        "name": "World Monitor",
+        "url": "https://world-monitor.com/",
+        "description": "News and event all around the world in realtime",
+        "tags": [
+            "web"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=world-monitor.com&sz=64"
+    },
+    {
+        "id": "1772323998218",
+        "name": "Founder Scan",
+        "url": "https://www.founderscan.dev/",
+        "description": "Check a website for optimizations with AI",
+        "tags": [
+            "web",
+            "SEO",
+            "tools"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=www.founderscan.dev&sz=64"
+    },
+    {
+        "id": "1772962277122",
+        "name": "VRSA",
+        "url": "https://vrsa.app/",
+        "description": "Write lyrics, generate music, arrange in a DAW, and manage full albums — all in one place.",
+        "tags": [
+            "music",
+            "AI",
+            "audio"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=vrsa.app&sz=64"
+    },
+    {
+        "id": "1772962465606",
+        "name": "Trend animator",
+        "url": "https://trend-animator.nixbiz.com/",
+        "description": "Create stunning animated charts from your data in seconds",
+        "tags": [
+            "productivity",
+            "tools"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=trend-animator.nixbiz.com&sz=64"
+    },
+    {
+        "id": "1774692911662",
+        "name": "Awesome PWA",
+        "url": "https://github.com/hemanth/awesome-pwa",
+        "description": "Github list of PWA apps and directories",
+        "tags": [
+            "apps",
+            "web",
+            "tools"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=github.com&sz=64"
+    },
+    {
+        "id": "1775934939371",
+        "name": "Post Spark",
+        "url": "https://postspark.app/",
+        "description": "Create mock ups for anything",
+        "tags": [
+            "images",
+            "tools",
+            "design"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=postspark.app&sz=64"
+    },
+    {
+        "id": "1775938314413",
+        "name": "Zero Start Up",
+        "url": "https://www.zerostartup.in/launchpad",
+        "description": "A SEO directory for apps and start ups launch",
+        "tags": [
+            "SEO",
+            "web"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=www.zerostartup.in&sz=64"
+    },
+    {
+        "id": "1775940241002",
+        "name": "Flight viz",
+        "url": "https://flight-viz.com/",
+        "description": "Realtime flights worldwide on the globe",
+        "tags": [
+            "web"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=flight-viz.com&sz=64"
+    },
+    {
+        "id": "1775943211392",
+        "name": "Open prompt hub",
+        "url": "https://openprompthub.io/browse",
+        "description": "Hub for prompts you can reuse in yourprojects",
+        "tags": [
+            "AI"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=openprompthub.io&sz=64"
+    },
+    {
+        "id": "1777624544327",
+        "name": "Colir",
+        "url": "https://colir.space/app/",
+        "description": "Gradient maker online",
+        "tags": [
+            "tools",
+            "web"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=colir.space&sz=64"
+    },
+    {
+        "id": "1777626530657",
+        "name": "Transmit Flow",
+        "url": "https://transmitflow.vercel.app/",
+        "description": "File transfer",
+        "tags": [
+            "files"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=transmitflow.vercel.app&sz=64"
+    },
+    {
+        "id": "1777626814252",
+        "name": "Any Drop",
+        "url": "https://anydrop.org/",
+        "description": "Share files, chat and more on a local network",
+        "tags": [
+            "tools",
+            "files"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=anydrop.org&sz=64"
+    },
+    {
+        "id": "1777627137966",
+        "name": "Quick Flo",
+        "url": "https://quickflo.app/free-tools",
+        "description": "some Free online tools",
+        "tags": [
+            "web",
+            "tools",
+            "productivity"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=quickflo.app&sz=64"
+    },
+    {
+        "id": "1777666280417",
+        "name": "Search ProductHunt",
+        "url": "https://www.producthunt.com/?ref=producthunt&_gl=1*1uu4grm*_ga*ODUwOTk4NDk5LjE3NjMzMjExMzc.*_ga_WZ46833KH9*czE3Nzc2NjYwMTQkbzE1OCRnMSR0MTc3NzY2NjE5MiRqMzkkbDAkaDA.&chat=true",
+        "description": "Search Producthunt with AI help",
+        "tags": [
+            "AI",
+            "apps",
+            "productivity"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=www.producthunt.com&sz=64"
+    },
+    {
+        "id": "1777666798997",
+        "name": "Draw beats",
+        "url": "https://drawbeats.com/",
+        "description": "Audio sequencer",
+        "tags": [
+            "music",
+            "audio"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=drawbeats.com&sz=64"
+    },
+    {
+        "id": "1777669641149",
+        "name": "Chart Generator",
+        "url": "https://embedful.io/chart-generator/",
+        "description": "Free chart generator",
+        "tags": [
+            "productivity",
+            "tools"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=embedful.io&sz=64"
+    },
+    {
+        "id": "1780258487202",
+        "name": "Media drop",
+        "url": "https://www.mediadropapp.com/",
+        "description": "Creativity tools",
+        "tags": [
+            "images",
+            "video",
+            "AI"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=www.mediadropapp.com&sz=64"
+    },
+    {
+        "id": "1780260166989",
+        "name": "Study song",
+        "url": "https://www.studysong.org/",
+        "description": "Songs from text or PDF",
+        "tags": [
+            "music",
+            "AI",
+            "audio"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=www.studysong.org&sz=64"
+    },
+    {
+        "id": "1780262080339",
+        "name": "AI OG image",
+        "url": "https://aiogimage.com/",
+        "description": "OG images for FB and X",
+        "tags": [
+            "SEO",
+            "web",
+            "coding"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=aiogimage.com&sz=64"
+    },
+    {
+        "id": "1780262131224",
+        "name": "No Code Jobs",
+        "url": "https://nocodejobs.org/agentic-jobs",
+        "description": "Freelance",
+        "tags": [
+            "freelance"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=nocodejobs.org&sz=64"
+    },
+    {
+        "id": "1780262407535",
+        "name": "Repurpose ai",
+        "url": "https://repurseai.netlify.app/app",
+        "description": "Repurpose content for any social media with AI",
+        "tags": [
+            "SEO",
+            "AI"
+        ],
+        "favicon": "https://repurseai.netlify.app/favicon.ico"
+    },
+    {
+        "id": "1780348083813",
+        "name": "Free upscaler",
+        "url": "https://free.upscaler.video/",
+        "description": "Upscale images and videos",
+        "tags": [
+            "images",
+            "video"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=free.upscaler.video&sz=64"
+    },
+    {
+        "id": "1780769836641",
+        "name": "Naviplus background remover",
+        "url": "https://tools.naviplus.io/toolset/images/remove-background",
+        "description": "background remover",
+        "tags": [
+            "images",
+            "image editing"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=tools.naviplus.io&sz=64"
+    },
+    {
+        "id": "1780769968949",
+        "name": "Image share",
+        "url": "https://tools.naviplus.io/toolset/images/upload-image",
+        "description": "Free single image sharing link",
+        "tags": [
+            "images",
+            "files"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=tools.naviplus.io&sz=64"
+    },
+    {
+        "id": "1780770444158",
+        "name": "Arena AI",
+        "url": "https://arena.ai/",
+        "description": "Multi AI chat",
+        "tags": [
+            "AI"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=arena.ai&sz=64"
+    },
+    {
+        "id": "1780770541510",
+        "name": "ConvertGo",
+        "url": "https://convertgo.app/",
+        "description": "Convert units and file formats",
+        "tags": [
+            "apps",
+            "tools",
+            "productivity"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=convertgo.app&sz=64"
+    },
+    {
+        "id": "1780770800727",
+        "name": "Meteor arcade",
+        "url": "https://meteorarcade.com/",
+        "description": "Create and play games",
+        "tags": [
+            "fun",
+            "games"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=meteorarcade.com&sz=64"
+    },
+    {
+        "id": "1780771441939",
+        "name": "Scrumly",
+        "url": "https://scrumly.tools/en",
+        "description": "Free SCRUM tools no registration",
+        "tags": [
+            "productivity"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=scrumly.tools&sz=64"
+    },
+    {
+        "id": "1780772141855",
+        "name": "AppWizzy",
+        "url": "https://appwizzy.com/",
+        "description": "Create and host AI apps",
+        "tags": [
+            "AI",
+            "web",
+            "apps"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=appwizzy.com&sz=64"
+    },
+    {
+        "id": "1780772433138",
+        "name": "Web3vacancy",
+        "url": "https://web3vacancy.com/",
+        "description": "Freelancing in crypto related fields",
+        "tags": [
+            "crypto",
+            "freelance"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=web3vacancy.com&sz=64"
+    },
+    {
+        "id": "1780772519516",
+        "name": "Talivo",
+        "url": "https://talivo.tech/",
+        "description": "Build website with AI and Google maps",
+        "tags": [
+            "AI",
+            "web",
+            "coding"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=talivo.tech&sz=64"
+    },
+    {
+        "id": "1780772760265",
+        "name": "Paste link Pro",
+        "url": "https://paste-link-pro.vercel.app/",
+        "description": "Share any plain text or code with expiration link",
+        "tags": [
+            "files",
+            "share",
+            "text"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=paste-link-pro.vercel.app&sz=64"
+    },
+    {
+        "id": "1780775725665",
+        "name": "Voila link",
+        "url": "https://www.voilalink.com/",
+        "description": "Link in Bio website",
+        "tags": [
+            "web"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=www.voilalink.com&sz=64"
+    },
+    {
+        "id": "1780775853456",
+        "name": "The AI map",
+        "url": "https://theaimap.app/",
+        "description": "Find right AI for the task",
+        "tags": [
+            "AI",
+            "productivity"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=theaimap.app&sz=64"
+    },
+    {
+        "id": "1780775973407",
+        "name": "Ethlab",
+        "url": "https://ethlab.io/",
+        "description": "ETH crypto",
+        "tags": [
+            "crypto"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=ethlab.io&sz=64"
+    },
+    {
+        "id": "1780776033657",
+        "name": "Musicbox",
+        "url": "https://musicbox.digital/",
+        "description": "Live streaming audio",
+        "tags": [
+            "audio",
+            "music",
+            "web"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=musicbox.digital&sz=64"
+    },
+    {
+        "id": "1780776165331",
+        "name": "WorldCalculator",
+        "url": "https://worldculator.com/",
+        "description": "Calculators for everything",
+        "tags": [
+            "productivity",
+            "tools"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=worldculator.com&sz=64"
+    },
+    {
+        "id": "1780776351990",
+        "name": "Forge spy",
+        "url": "https://www.forgespy.com/scan",
+        "description": "Fake and AI generated content detection",
+        "tags": [
+            "AI",
+            "images",
+            "text"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=www.forgespy.com&sz=64"
+    },
+    {
+        "id": "1780776450956",
+        "name": "Prism my resume builder",
+        "url": "https://prismyourresumebuilder.vercel.app/",
+        "description": "Free CV resume builder",
+        "tags": [
+            "productivity",
+            "apps"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=prismyourresumebuilder.vercel.app&sz=64"
+    },
+    {
+        "id": "1780776578051",
+        "name": "Freetools",
+        "url": "https://freetools.krishnabuilds.in/",
+        "description": "Free tools",
+        "tags": [
+            "tools",
+            "productivity",
+            "apps"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=freetools.krishnabuilds.in&sz=64"
+    },
+    {
+        "id": "1780777849130",
+        "name": "JSON kit",
+        "url": "https://jsonkit.co/",
+        "description": "JSON tools and converters",
+        "tags": [
+            "files",
+            "coding",
+            "tools"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=jsonkit.co&sz=64"
+    },
+    {
+        "id": "1780778076047",
+        "name": "Random chat",
+        "url": "https://super-app-82b9b.web.app/",
+        "description": "Random p2p chat",
+        "tags": [
+            "chat"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=super-app-82b9b.web.app&sz=64"
+    },
+    {
+        "id": "1780778271077",
+        "name": "Tool launch hub",
+        "url": "https://toollaunchhub.com/",
+        "description": "Free online tools, converters and calculators",
+        "tags": [
+            "apps",
+            "web",
+            "tools"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=toollaunchhub.com&sz=64"
+    },
+    {
+        "id": "1780778514956",
+        "name": "Free document maker",
+        "url": "https://www.freedocumentmaker.com/mp3-to-art-track",
+        "description": "mp3 to mp4 + a lot of other tools",
+        "tags": [
+            "tools",
+            "video",
+            "apps"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=www.freedocumentmaker.com&sz=64"
+    },
+    {
+        "id": "1780778647509",
+        "name": "Helios today",
+        "url": "https://www.helios.today/",
+        "description": "Freelance tools",
+        "tags": [
+            "freelance"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=www.helios.today&sz=64"
+    },
+    {
+        "id": "1780778710281",
+        "name": "Instant font",
+        "url": "https://instantfont.com/",
+        "description": "Preview and use fonts",
+        "tags": [
+            "text",
+            "web"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=instantfont.com&sz=64"
+    },
+    {
+        "id": "1780779249305",
+        "name": "Angeldesk vc",
+        "url": "https://www.angeldesk.vc/",
+        "description": "Start up product launch analysis",
+        "tags": [
+            "productivity",
+            "apps",
+            "business"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=www.angeldesk.vc&sz=64"
+    },
+    {
+        "id": "1780779832244",
+        "name": "App launch forge",
+        "url": "https://app-launch-forge.aiproficient.org/app/#/welcome",
+        "description": "App launch forge",
+        "tags": [
+            "apps",
+            "marketing",
+            "seo"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=app-launch-forge.aiproficient.org&sz=64"
+    },
+    {
+        "id": "1780780098756",
+        "name": "Clip Drop",
+        "url": "https://clipdrop.co/tools",
+        "description": "Ai image editing tools",
+        "tags": [
+            "AI",
+            "image editing"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=clipdrop.co&sz=64"
+    },
+    {
+        "id": "1780780687989",
+        "name": "PikaSEO",
+        "url": "https://pikaseo.com/free-tools",
+        "description": "SEO tools",
+        "tags": [
+            "SEO",
+            "web"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=pikaseo.com&sz=64"
+    },
+    {
+        "id": "1780783199459",
+        "name": "Make ai",
+        "url": "https://makeai.up.railway.app/",
+        "description": "Make games with AI",
+        "tags": [
+            "AI",
+            "fun",
+            "games"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=makeai.up.railway.app&sz=64"
+    },
+    {
+        "id": "1780784593730",
+        "name": "I m bored",
+        "url": "https://www.im-bored.cool/",
+        "description": "When you're bored should check this website",
+        "tags": [
+            "fun"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=www.im-bored.cool&sz=64"
+    },
+    {
+        "id": "1780784704201",
+        "name": "Nastix patterns",
+        "url": "https://nastix-patterns.com/",
+        "description": "Pattern templates and cut plans for clothes",
+        "tags": [
+            "productivity",
+            "business"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=nastix-patterns.com&sz=64"
+    },
+    {
+        "id": "1780785496073",
+        "name": "Zingo tools",
+        "url": "https://www.zingotools.com/",
+        "description": "calculators and converters",
+        "tags": [
+            "productivity",
+            "tools"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=www.zingotools.com&sz=64"
+    },
+    {
+        "id": "1780785651888",
+        "name": "Agentcritiq",
+        "url": "https://agentcritiq.com/",
+        "description": "Reviews on AI",
+        "tags": [
+            "AI"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=agentcritiq.com&sz=64"
+    },
+    {
+        "id": "1780785875977",
+        "name": "Daivenci",
+        "url": "https://daivenci.app/",
+        "description": "Daivenci AI image generator and tools",
+        "tags": [
+            "images",
+            "image editing"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=daivenci.app&sz=64"
+    },
+    {
+        "id": "1780786071907",
+        "name": "AI dash",
+        "url": "https://aidashxp.com/",
+        "description": "A dashboard with AIs reviewed",
+        "tags": [
+            "AI"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=aidashxp.com&sz=64"
+    },
+    {
+        "id": "1780786270274",
+        "name": "EZYimg",
+        "url": "https://www.ezyimg.com/",
+        "description": "Easy image and video editing and effects",
+        "tags": [
+            "video",
+            "images",
+            "image editing"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=www.ezyimg.com&sz=64"
+    },
+    {
+        "id": "1780786403819",
+        "name": "Foldy cards",
+        "url": "https://www.foldycards.com/",
+        "description": "Make foldable card invitations",
+        "tags": [
+            "image editing",
+            "fun"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=www.foldycards.com&sz=64"
+    },
+    {
+        "id": "1780825498671",
+        "name": "Kanini",
+        "url": "https://kanini.top/#tools",
+        "description": "Online tools",
+        "tags": [
+            "apps",
+            "web",
+            "tools"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=kanini.top&sz=64"
+    },
+    {
+        "id": "1780826238527",
+        "name": "I need more views",
+        "url": "https://ineedmoreviews.com/",
+        "description": "View for a View, visit to be visited",
+        "tags": [
+            "SEO",
+            "web"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=ineedmoreviews.com&sz=64"
+    },
+    {
+        "id": "1780828606785",
+        "name": "TalkLink",
+        "url": "https://talklink.space/",
+        "description": "Instant private video chatrooms with invitation link",
+        "tags": [
+            "chat",
+            "video"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=talklink.space&sz=64"
+    },
+    {
+        "id": "1780829293743",
+        "name": "EmailBuilder",
+        "url": "https://emailbuilder.in/",
+        "description": "Build HTML Email templates",
+        "tags": [
+            "web",
+            "SEO"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=emailbuilder.in&sz=64"
+    },
+    {
+        "id": "1780831603028",
+        "name": "Agent filter",
+        "url": "https://agentfilter.com/",
+        "description": "Find and compare AI agents",
+        "tags": [
+            "AI"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=agentfilter.com&sz=64"
+    },
+    {
+        "id": "1781420353019",
+        "name": "Kimi",
+        "url": "https://www.kimi.com/",
+        "description": "AI chat and agents",
+        "tags": [
+            "AI"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=www.kimi.com&sz=64"
+    },
+    {
+        "id": "1781423484952",
+        "name": "GrepCut",
+        "url": "https://studio.grepcut.com/",
+        "description": "Online AI video editor",
+        "tags": [
+            "video"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=studio.grepcut.com&sz=64"
+    },
+    {
+        "id": "1781424293037",
+        "name": "HR pay calc",
+        "url": "https://hrpaycalc.com/",
+        "description": "HR and pay/salary calculators",
+        "tags": [
+            "productivity"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=hrpaycalc.com&sz=64"
+    },
+    {
+        "id": "1781465509797",
+        "name": "Miro",
+        "url": "https://miro.com/online-whiteboard/",
+        "description": "Free no registration collaborative whiteboard",
+        "tags": [
+            "images",
+            "image editing",
+            "chat"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=miro.com&sz=64"
+    },
+    {
+        "id": "1781465579019",
+        "name": "Pro boards",
+        "url": "https://www.proboards.com/",
+        "description": "Create a free forum",
+        "tags": [
+            "SEO",
+            "web"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=www.proboards.com&sz=64"
+    },
+    {
+        "id": "1781470012543",
+        "name": "Spatial Chat",
+        "url": "https://spatial.chat/",
+        "description": "Virtual rooms and meetings",
+        "tags": [
+            "chat",
+            "web"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=spatial.chat&sz=64"
+    },
+    {
+        "id": "1781470118375",
+        "name": "Video2frame",
+        "url": "https://video2frame.com/",
+        "description": "Extract frames from a video",
+        "tags": [
+            "video",
+            "images"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=video2frame.com&sz=64"
+    },
+    {
+        "id": "1781470751539",
+        "name": "LaunchDB",
+        "url": "https://launchdb.vercel.app/",
+        "description": "Find where to submit your product",
+        "tags": [
+            "SEO",
+            "web"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=launchdb.vercel.app&sz=64"
+    },
+    {
+        "id": "1781470924311",
+        "name": "Text to CAD",
+        "url": "https://textocad.com/",
+        "description": "3D CAD models from a text prompt",
+        "tags": [
+            "3D",
+            "tools",
+            "design"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=textocad.com&sz=64"
+    },
+    {
+        "id": "1781556541369",
+        "name": "Space point dynamics",
+        "url": "https://space.pointdynamics.com/app/",
+        "description": "Space",
+        "tags": [
+            "fun"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=space.pointdynamics.com&sz=64"
+    },
+    {
+        "id": "1781556767581",
+        "name": "Imagica",
+        "url": "https://imagica-image-compressor.vercel.app/",
+        "description": "Image compressor",
+        "tags": [
+            "images",
+            "image editing"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=imagica-image-compressor.vercel.app&sz=64"
+    },
+    {
+        "id": "1781557238684",
+        "name": "Pipedock",
+        "url": "https://pipedock.io/",
+        "description": "An AI editor",
+        "tags": [
+            "AI",
+            "text"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=pipedock.io&sz=64"
+    },
+    {
+        "id": "1781557348292",
+        "name": "Plainvoices",
+        "url": "https://plainvoices.com/",
+        "description": "Free invoices",
+        "tags": [
+            "business"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=plainvoices.com&sz=64"
+    },
+    {
+        "id": "1781557696480",
+        "name": "Hue craft",
+        "url": "https://huecraft1.netlify.app/",
+        "description": "Webmaster tools",
+        "tags": [
+            "coding",
+            "web",
+            "tools"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=huecraft1.netlify.app&sz=64"
+    },
+    {
+        "id": "1781558335754",
+        "name": "Dropmatico",
+        "url": "https://dropmatico.com/app",
+        "description": "Format images to right sizes for social media",
+        "tags": [
+            "images",
+            "image editing"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=dropmatico.com&sz=64"
+    },
+    {
+        "id": "1781558421284",
+        "name": "Tinfoil pigeons",
+        "url": "https://tinfoilpigeons.com/",
+        "description": "Airplane radar over your location",
+        "tags": [
+            "fun"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=tinfoilpigeons.com&sz=64"
+    },
+    {
+        "id": "1781558813381",
+        "name": "Free TTS",
+        "url": "https://freetts.org/",
+        "description": "Text to speech",
+        "tags": [
+            "audio",
+            "productivity"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=freetts.org&sz=64"
+    },
+    {
+        "id": "1781559316725",
+        "name": "VNTA agency",
+        "url": "https://vnta.agency/tools",
+        "description": "Some web tools you may've missed",
+        "tags": [
+            "web",
+            "SEO"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=vnta.agency&sz=64"
+    },
+    {
+        "id": "1781559524693",
+        "name": "MergeJsonFiles",
+        "url": "https://mergejsonfiles.com/tools/",
+        "description": "All JSON tools on one place",
+        "tags": [
+            "coding",
+            "web",
+            "tools"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=mergejsonfiles.com&sz=64"
+    },
+    {
+        "id": "1782555661277",
+        "name": "Tools palace",
+        "url": "https://toolpalace.online/",
+        "description": "Collection of free online tools",
+        "tags": [
+            "tools",
+            "web",
+            "productivity"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=toolpalace.online&sz=64"
+    },
+    {
+        "id": "1782558913602",
+        "name": "Links in",
+        "url": "https://linksin.cc/",
+        "description": "Disposable short links that disappear after X visits",
+        "tags": [
+            "web",
+            "tools"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=linksin.cc&sz=64"
+    },
+    {
+        "id": "1783419681164",
+        "name": "Exode UI",
+        "url": "https://app.exodeui.com/",
+        "description": "Animation and more, like Canva but better",
+        "tags": [
+            "images",
+            "video",
+            "design"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=app.exodeui.com&sz=64"
+    },
+    {
+        "id": "1783419804010",
+        "name": "Linker page",
+        "url": "https://linker.page/",
+        "description": "Link in BIO",
+        "tags": [
+            "web",
+            "SEO"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=linker.page&sz=64"
+    },
+    {
+        "id": "1783421346741",
+        "name": "Seenly",
+        "url": "https://seenly.tech/",
+        "description": "Like linktree + your video intro",
+        "tags": [
+            "web",
+            "SEO",
+            "freelance"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=seenly.tech&sz=64"
+    },
+    {
+        "id": "1783421436397",
+        "name": "Keep.coffee",
+        "url": "https://www.keep.coffee/",
+        "description": "Fundrising with crypto",
+        "tags": [
+            "crypto",
+            "business",
+            "web"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=www.keep.coffee&sz=64"
+    },
+    {
+        "id": "1783421497339",
+        "name": "launch studio",
+        "url": "https://launch-studio-three.vercel.app/",
+        "description": "Turns ads into various ad formats",
+        "tags": [
+            "marketing",
+            "web",
+            "business"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=launch-studio-three.vercel.app&sz=64"
+    },
+    {
+        "id": "1783421528754",
+        "name": "Clap storm",
+        "url": "https://www.clapstorm.com/",
+        "description": "",
+        "tags": [
+            "SEO",
+            "web"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=www.clapstorm.com&sz=64"
+    },
+    {
+        "id": "1783421610493",
+        "name": "Amico AI",
+        "url": "https://www.amico-ai.com/",
+        "description": "Fun Ai to chat with",
+        "tags": [
+            "AI",
+            "web",
+            "fun"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=www.amico-ai.com&sz=64"
+    },
+    {
+        "id": "1783421775742",
+        "name": "Inka QR",
+        "url": "https://inka-qr.inkapreneur.com/",
+        "description": "QR codes with analytics",
+        "tags": [
+            "productivity",
+            "business"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=inka-qr.inkapreneur.com&sz=64"
+    },
+    {
+        "id": "1783422154038",
+        "name": "Slopdar",
+        "url": "https://slopdar.com/",
+        "description": "Check if a website is build with AI",
+        "tags": [
+            "AI",
+            "web",
+            "SEO"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=slopdar.com&sz=64"
+    },
+    {
+        "id": "1783422527127",
+        "name": "Centr.ee",
+        "url": "https://centr.ee/",
+        "description": "Link in Bio",
+        "tags": [
+            "web",
+            "games"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=centr.ee&sz=64"
+    },
+    {
+        "id": "1783422589227",
+        "name": "The design AI",
+        "url": "https://www.thedesignai.com/",
+        "description": "Images and videos",
+        "tags": [
+            "AI",
+            "images",
+            "video"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=www.thedesignai.com&sz=64"
+    },
+    {
+        "id": "1783422654985",
+        "name": "Z.AI",
+        "url": "https://chat.z.ai/",
+        "description": "Chinese AI models on one place",
+        "tags": [
+            "AI"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=chat.z.ai&sz=64"
+    },
+    {
+        "id": "1783422753304",
+        "name": "Iconaudit",
+        "url": "https://iconaudit.com/",
+        "description": "LinkdIN profile audit",
+        "tags": [
+            "SEO",
+            "web"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=iconaudit.com&sz=64"
+    },
+    {
+        "id": "1783424895892",
+        "name": "Shediy",
+        "url": "https://shediy.app/",
+        "description": "Cutting plans for woodworking and construction",
+        "tags": [
+            "productivity",
+            "3D",
+            "design"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=shediy.app&sz=64"
+    },
+    {
+        "id": "1783424996081",
+        "name": "Clipart free",
+        "url": "https://clipart.free/",
+        "description": "Free clipart",
+        "tags": [
+            "images",
+            "web",
+            "design"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=clipart.free&sz=64"
+    },
+    {
+        "id": "1783425114379",
+        "name": "Social buzz pillars",
+        "url": "https://socialbuzz-pillars.vercel.app/",
+        "description": "Social images and sharing",
+        "tags": [
+            "marketing",
+            "web"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=socialbuzz-pillars.vercel.app&sz=64"
+    },
+    {
+        "id": "1783425255394",
+        "name": "Resume mig",
+        "url": "https://resume.migmigapp.com/",
+        "description": "No login resume and CV builder",
+        "tags": [
+            "productivity",
+            "business",
+            "freelance"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=resume.migmigapp.com&sz=64"
+    },
+    {
+        "id": "1783495406362",
+        "name": "Zenoedit",
+        "url": "https://zenoedit.com/",
+        "description": "Remove watermarks from images and videos",
+        "tags": [
+            "video",
+            "images",
+            "image editing"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=zenoedit.com&sz=64"
+    },
+    {
+        "id": "1783495640824",
+        "name": "Dumb question AI",
+        "url": "https://dumbquestion.ai/",
+        "description": "Sarcastic AI",
+        "tags": [
+            "AI",
+            "fun"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=dumbquestion.ai&sz=64"
+    },
+    {
+        "id": "1783495767386",
+        "name": "AI stickers",
+        "url": "https://www.aisticker.pics/",
+        "description": "Generate stickers for Discord, Telegram and social media",
+        "tags": [
+            "images",
+            "image editing"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=www.aisticker.pics&sz=64"
+    },
+    {
+        "id": "1783495849654",
+        "name": "Favor PDF",
+        "url": "https://favorpdf.com/",
+        "description": "Free online PDF tools and converters",
+        "tags": [
+            "productivity",
+            "tools",
+            "files"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=favorpdf.com&sz=64"
+    },
+    {
+        "id": "1783495974745",
+        "name": "Tool reign",
+        "url": "https://toolreign.com/",
+        "description": "Free online productivity tools and converters (280+)",
+        "tags": [
+            "productivity",
+            "tools",
+            "web"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=toolreign.com&sz=64"
+    },
+    {
+        "id": "1783496206180",
+        "name": "Icon City",
+        "url": "https://iconicity.cc/",
+        "description": "Create icons online",
+        "tags": [
+            "images",
+            "image editing"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=iconicity.cc&sz=64"
+    },
+    {
+        "id": "1783496400898",
+        "name": "Zap kit",
+        "url": "https://zapkitt.com/",
+        "description": "Free online productivity and business tools supported by AI",
+        "tags": [
+            "business",
+            "productivity",
+            "tools"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=zapkitt.com&sz=64"
+    },
+    {
+        "id": "1783496837828",
+        "name": "App orbit",
+        "url": "https://www.app-orbit.net/",
+        "description": "Shows app performance, downloads, revenue from one place",
+        "tags": [
+            "coding",
+            "web",
+            "marketing"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=www.app-orbit.net&sz=64"
+    },
+    {
+        "id": "1783497605748",
+        "name": "Zip snapper",
+        "url": "https://zipsnapper.com/",
+        "description": "Convert images into WebP and other image formats",
+        "tags": [
+            "images",
+            "image editing"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=zipsnapper.com&sz=64"
+    },
+    {
+        "id": "1783497741125",
+        "name": "Paper fit",
+        "url": "https://paperfit.app/",
+        "description": "PDF tools",
+        "tags": [
+            "files",
+            "productivity"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=paperfit.app&sz=64"
+    },
+    {
+        "id": "1783498991325",
+        "name": "Repost grid",
+        "url": "https://repostgrid.com/",
+        "description": "Split images into a grid and save as parts",
+        "tags": [
+            "images",
+            "image editing"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=repostgrid.com&sz=64"
+    },
+    {
+        "id": "1783500421347",
+        "name": "Blyft",
+        "url": "https://blyft.app/",
+        "description": "AI no code builds website, app, landing page, branding, UI/UX, marketing assets (Free to start)",
+        "tags": [
+            "web",
+            "AI",
+            "design"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=blyft.app&sz=64"
+    },
+    {
+        "id": "1783500604031",
+        "name": "Social hub global",
+        "url": "https://socialhubglobal.com/",
+        "description": "Social media where you can monetize your content and get paid in crypto",
+        "tags": [
+            "marketing",
+            "web",
+            "crypto"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=socialhubglobal.com&sz=64"
+    },
+    {
+        "id": "1783500756984",
+        "name": "Code utility kit",
+        "url": "https://www.codeutilitykit.com/",
+        "description": "Online tools for coders",
+        "tags": [
+            "tools",
+            "coding",
+            "web"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=www.codeutilitykit.com&sz=64"
+    },
+    {
+        "id": "1783797824666",
+        "name": "i40pilot",
+        "url": "https://i40pilot.app/",
+        "description": "",
+        "tags": [
+            "AI",
+            "coding"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=i40pilot.app&sz=64"
+    },
+    {
+        "id": "1783798755474",
+        "name": "dividendstacker",
+        "url": "https://dividendstacker.com/",
+        "description": "",
+        "tags": [
+            "business"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=dividendstacker.com&sz=64"
+    },
+    {
+        "id": "1783798871543",
+        "name": "Boltshare",
+        "url": "https://www.boltshare.in/",
+        "description": "file sharing, no login",
+        "tags": [
+            "files",
+            "web",
+            "tools"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=www.boltshare.in&sz=64"
+    },
+    {
+        "id": "1783799115144",
+        "name": "printlykiddo",
+        "url": "https://printlykiddo.com/",
+        "description": "Free printables for kids",
+        "tags": [
+            "fun"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=printlykiddo.com&sz=64"
+    },
+    {
+        "id": "1783799262326",
+        "name": "jamboree.space",
+        "url": "https://jamboree.space/",
+        "description": "Online colaborative synthetisyzer",
+        "tags": [
+            "music",
+            "fun"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=jamboree.space&sz=64"
+    },
+    {
+        "id": "1783800046171",
+        "name": "https://marsdrop",
+        "url": "https://marsdrop.in/",
+        "description": "",
+        "tags": [],
+        "favicon": "https://www.google.com/s2/favicons?domain=marsdrop.in&sz=64"
+    },
+    {
+        "id": "1783800461843",
+        "name": "Convert in seconds",
+        "url": "https://convertinseconds.com/",
+        "description": "File conversion",
+        "tags": [
+            "files",
+            "tools",
+            "productivity"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=convertinseconds.com&sz=64"
+    },
+    {
+        "id": "1783801553561",
+        "name": "myosin.xyz/hivemind-audit",
+        "url": "https://myosin.xyz/hivemind-audit",
+        "description": "Analyzes website for content and context",
+        "tags": [
+            "web",
+            "SEO",
+            "business"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=myosin.xyz&sz=64"
+    },
+    {
+        "id": "1783803863597",
+        "name": "Lucidvia",
+        "url": "https://www.lucidvia.com/",
+        "description": "Check a website AI SEO readiness",
+        "tags": [
+            "web",
+            "SEO"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=www.lucidvia.com&sz=64"
+    },
+    {
+        "id": "1784066052333",
+        "name": "Z.AI audio",
+        "url": "https://audio.z.ai/",
+        "description": "Text2speech",
+        "tags": [
+            "tools",
+            "productivity",
+            "AI"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=audio.z.ai&sz=64"
+    },
+    {
+        "id": "1784069011085",
+        "name": "Inputbenchmark",
+        "url": "https://inputbenchmark.com/",
+        "description": "Benchmark your mouse, keyboard and your skills and memory",
+        "tags": [
+            "fun"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=inputbenchmark.com&sz=64"
+    },
+    {
+        "id": "1784069575734",
+        "name": "Orivon",
+        "url": "https://orivon.so/",
+        "description": "Personality analysis",
+        "tags": [
+            "fun"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=orivon.so&sz=64"
+    },
+    {
+        "id": "1784069961051",
+        "name": "The OG canvas",
+        "url": "https://www.theogcanvas.com/templates",
+        "description": "Create OG images and tags",
+        "tags": [
+            "SEO",
+            "web",
+            "development"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=www.theogcanvas.com&sz=64"
+    },
+    {
+        "id": "1784070185357",
+        "name": "Just vibe",
+        "url": "https://justvibe.com/",
+        "description": "The search engine that answers with apps",
+        "tags": [
+            "web",
+            "apps"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=justvibe.com&sz=64"
+    },
+    {
+        "id": "1784102486699",
+        "name": "Surge OS",
+        "url": "https://www.surgeos.app/",
+        "description": "AI generated articles 3 per week for free",
+        "tags": [
+            "web",
+            "SEO",
+            "text"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=www.surgeos.app&sz=64"
+    },
+    {
+        "id": "1784102568758",
+        "name": "Doxad",
+        "url": "https://www.doxad.cloud/",
+        "description": "File conversion online",
+        "tags": [
+            "files",
+            "tools"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=www.doxad.cloud&sz=64"
+    },
+    {
+        "id": "1784102949471",
+        "name": "sqli.to",
+        "url": "https://sqli.to/",
+        "description": "SQL queries",
+        "tags": [
+            "data",
+            "web"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=sqli.to&sz=64"
+    },
+    {
+        "id": "1784103261254",
+        "name": "Animos",
+        "url": "https://animos.app/editor",
+        "description": "Animations from your images ready for web presentations",
+        "tags": [
+            "animation",
+            "web",
+            "design"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=animos.app&sz=64"
+    },
+    {
+        "id": "1784103329771",
+        "name": "Branda",
+        "url": "https://creative.context.dev/",
+        "description": "Creates ads from any URL that follow your brand",
+        "tags": [
+            "marketing",
+            "design",
+            "images"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=creative.context.dev&sz=64"
+    },
+    {
+        "id": "1784104367770",
+        "name": "The rate forge",
+        "url": "https://www.therateforge.com/#calculator",
+        "description": "Freelance rate calculator",
+        "tags": [
+            "freelance",
+            "business"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=www.therateforge.com&sz=64"
+    },
+    {
+        "id": "1784105774538",
+        "name": "Tax and time",
+        "url": "https://taxandtime.com/",
+        "description": "Taxes, salaries, time tracking. No login",
+        "tags": [
+            "business",
+            "tools"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=taxandtime.com&sz=64"
+    },
+    {
+        "id": "1784106003389",
+        "name": "Pling",
+        "url": "https://pling.banegasn.dev/",
+        "description": "Free video meeting P2P chat rooms",
+        "tags": [
+            "chat",
+            "web"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=pling.banegasn.dev&sz=64"
+    },
+    {
+        "id": "1784106075413",
+        "name": "All tools hub",
+        "url": "https://www.alltoolhub.tech/",
+        "description": "Free online tools",
+        "tags": [
+            "web",
+            "tools",
+            "productivity"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=www.alltoolhub.tech&sz=64"
+    },
+    {
+        "id": "1784106705055",
+        "name": "Danab",
+        "url": "https://www.danab.app/",
+        "description": "More or less like https://nonconfirmed.com/miniproductivity",
+        "tags": [
+            "freelance",
+            "business",
+            "productivity"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=www.danab.app&sz=64"
+    },
+    {
+        "id": "1784190297988",
+        "name": "Emkei",
+        "url": "https://emkei.cz",
+        "description": "Free online fake mailer with attachments, encryption,\nHTML editor and advanced settings",
+        "tags": [
+            "chat",
+            "productivity",
+            "security"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=emkei.cz&sz=64"
+    },
+    {
+        "id": "1784971908209",
+        "name": "Word in web",
+        "url": "https://word-in-web.com/",
+        "description": "Online word with DOCX export",
+        "tags": [
+            "text",
+            "productivity",
+            "web"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=word-in-web.com&sz=64"
+    },
+    {
+        "id": "1794735644844ois2y",
+        "name": "Play with JSON",
+        "url": "https://playwithjson.com/tools",
+        "description": "JSON tools",
+        "tags": [
+            "coding",
+            "development"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=playwithjson.com&sz=64"
+    },
+    {
+        "id": "1794735967866ym2mu",
+        "name": "ToolAzura Pro",
+        "url": "https://toolzaura.pro/",
+        "description": "Online tools for anything",
+        "tags": [
+            "web",
+            "tools",
+            "utilities"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=toolzaura.pro&sz=64"
+    },
+    {
+        "id": "1794737445148hxocc",
+        "name": "All QR",
+        "url": "https://allqr.co/",
+        "description": "QR codes with images and descriptions",
+        "tags": [
+            "web",
+            "tools"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=allqr.co&sz=64"
+    },
+    {
+        "id": "1794764822569a83iy",
+        "name": "Hits studio",
+        "url": "https://hitstudio.org/",
+        "description": "Some audio tools and beats",
+        "tags": [
+            "audio",
+            "productivity",
+            "music"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=hitstudio.org&sz=64"
+    },
+    {
+        "id": "1794764922710y6qm8",
+        "name": "Code Quest",
+        "url": "https://codequest.work/generator/animation-gallery/en/",
+        "description": "CSS animations generator",
+        "tags": [
+            "web",
+            "tools",
+            "design"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=codequest.work&sz=64"
+    },
+    {
+        "id": "17947649899568sl3q",
+        "name": "Scan mint site",
+        "url": "https://scanmintsite.space/",
+        "description": "No expiry customized QR codes",
+        "tags": [
+            "tools",
+            "productivity"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=scanmintsite.space&sz=64"
+    },
+    {
+        "id": "1794765071455rq1jl",
+        "name": "Stegano graphics",
+        "url": "https://stegano.graphics/",
+        "description": "Hide a text into an image",
+        "tags": [
+            "tools",
+            "productivity",
+            "security"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=stegano.graphics&sz=64"
+    },
+    {
+        "id": "1794765243965mdnm9",
+        "name": "What the internet loves",
+        "url": "https://whattheinternetloves.elsewherelab.space/",
+        "description": "Check what is trending on the web",
+        "tags": [
+            "web",
+            "SEO",
+            "tools"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=whattheinternetloves.elsewherelab.space&sz=64"
+    },
+    {
+        "id": "1795380978867jbqci",
+        "name": "Featervid",
+        "url": "https://feathervid.com/tools/trim-video",
+        "description": "Video tools online",
+        "tags": [
+            "video",
+            "tools"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=feathervid.com&sz=64"
+    },
+    {
+        "id": "1795813033149u72qd",
+        "name": "Letter Blaze",
+        "url": "https://letterblaze.com/studio",
+        "description": "Animated text effects",
+        "tags": [
+            "images",
+            "image editing",
+            "video"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=letterblaze.com&sz=64"
+    },
+    {
+        "id": "1795985784157p4m8l",
+        "name": "Sprite Fusion",
+        "url": "https://www.spritefusion.com/",
+        "description": "GIFs and sprites + animated GIFs automation",
+        "tags": [
+            "images",
+            "video",
+            "animation"
+        ],
+        "favicon": "https://www.google.com/s2/favicons?domain=www.spritefusion.com&sz=64"
+    }
 ]
