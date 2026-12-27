@@ -10,7 +10,7 @@
 
     A single, self-contained HTML file for editing apps.json without any
     server, PHP or internet connection. Open it straight from disk
-    (double-click) next to apps.json.
+    (double-click) next to apps.json and index.html in the same folder.
 
     How it works:
       - "Open apps.json" uses the File System Access API (Chrome / Edge /
@@ -18,12 +18,9 @@
       - In Firefox / Safari it falls back to a regular file picker; saving
         then downloads apps.json, which you copy back over the old file.
       - Drag & drop apps.json onto the page, or paste JSON, also work.
-    Icon handling is identical to index.html / bookmarks.html:
-      stored favicon -> site's own /favicon.ico, /favicon.png, /logo.png or
-      /icon.png -> Google's favicon service -> local favicon.ico.
 
     App Library is created by Stojan Nikolovski (aka ColeN, aka ColeNikol
-    or simply just "C") for the NonConfirmed.com
+    or simply just "C") for the NonConfirmed.com and licenced under a MIT licence
 -->
 <style>
     :root {
